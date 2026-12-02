@@ -1,3 +1,9 @@
 [build]
   publish = "."
   command = "echo static site, no build step"
+
+# Videos are large and rarely change: let browsers cache them for a week.
+[[headers]]
+  for = "/assets/video/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
