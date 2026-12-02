@@ -18,13 +18,13 @@ window.SITE = {
   seo: {
     title: "Кочевник | Культурные туры по Кыргызстану",
     description: "Кок-бору, охота с беркутом, сборка юрты и жизнь в кочевой семье. Малые группы, местные гиды.",
-    shareImage: "assets/img/ethno-04.jpg"
+    shareImage: "assets/img/ethno-03.jpg"
   },
   hero: {
     eyebrow: "Кочевник · с местными семьями",
     title: "Культурные туры по Кыргызстану",
     subtitle: "Кок-бору, беркутчи, сборка юрты и ночь в кочевой семье на джайлоо. Культура вживую, а не в музее.",
-    image: "assets/img/ethno-04.jpg",
+    image: "assets/img/ethno-03.jpg",
     badges: ["Май — сентябрь", "До 10 гостей", "Местные семьи", "Русский · English"]
   },
   about: {
@@ -34,7 +34,7 @@ window.SITE = {
       "Наши гиды — из семей, где до сих пор держат лошадей, ставят юрты и охотятся с беркутом. Мы не показываем «шоу для туристов», а берём вас туда, где это просто жизнь.",
       "Часть денег с каждого тура остаётся у семей, которые вас принимают."
     ],
-    image: "assets/img/ethno-01.jpg",
+    image: "assets/img/ethno-eagle-portrait.jpg",
     stats: [ { value: "12", label: "семей-партнёров" }, { value: "2 000+", label: "гостей" }, { value: "8", label: "лет туров" } ]
   },
   features: {
@@ -50,14 +50,14 @@ window.SITE = {
   toursIntro: { eyebrow: "Туры и цены", title: "Выберите впечатление", text: "Цены за человека при группе от 4 человек." },
   tours: [
     {
-      name: "Юрта своими руками", tag: "Для всех", image: "assets/img/ethno-02.jpg",
+      name: "Юрта своими руками", tag: "Для всех", image: "assets/img/ethno-yurtframe.jpg",
       duration: "1 день", difficulty: "Лёгкая", groupSize: "До 10", price: 60, priceNote: "за человека",
       summary: "Вместе с семьёй собираем юрту: решётки, купол-тюндюк, войлок. Обед внутри своей юрты.",
       includes: ["Трансфер из Бишкека", "Гид", "Мастер-класс", "Обед"],
       dates: ["Ежедневно с мая по сентябрь"]
     },
     {
-      name: "Кок-бору и праздник в аиле", tag: "Самый популярный", image: "assets/img/ethno-05.jpg",
+      name: "Кок-бору и праздник в аиле", tag: "Самый популярный", image: "assets/img/ethno-kokboru.jpg",
       duration: "2 дня / 1 ночь", difficulty: "Лёгкая", groupSize: "До 10", price: 140, priceNote: "за человека",
       summary: "Настоящая игра кок-бору, скачки, борьба на конях и ночь в юрте с семьёй игроков.",
       itinerary: ["Выезд из Бишкека, обед в пути.", "Кок-бору и национальные игры.", "Ужин и ночь в юрте.", "Утро с семьёй, возвращение."],
@@ -72,7 +72,7 @@ window.SITE = {
       includes: ["Транспорт", "Гид", "Показ охоты", "Обед"]
     },
     {
-      name: "Индивидуальный культурный тур", image: "assets/img/ethno-09.jpg",
+      name: "Индивидуальный культурный тур", image: "assets/img/ethno-06.jpg",
       duration: "На ваш выбор", difficulty: "Любая", groupSize: "1–20", price: "От $150 за группу",
       summary: "Свадьба, праздник Нооруз, фестиваль кочевников — подберём под ваши даты."
     }
@@ -80,13 +80,13 @@ window.SITE = {
   galleryTitle: "Моменты наших туров",
   gallery: [
     { src: "assets/img/ethno-03.jpg", alt: "Купол юрты с кистями" },
+    { src: "assets/img/ethno-kokboru2.jpg", alt: "Кок-бору на скаку" },
     { src: "assets/img/ethno-06.jpg", alt: "Внутри красной юрты" },
-    { src: "assets/img/ethno-08.jpg", alt: "Кок-бору на скаку" },
-    { src: "assets/img/ethno-10.jpg", alt: "Подхват на полном ходу" },
-    { src: "assets/img/ethno-02.jpg", alt: "Сборка юрты" },
-    { src: "assets/img/ethno-05.jpg", alt: "Игроки кок-бору" },
+    { src: "assets/img/ethno-eagle.jpg", alt: "Беркут" },
+    { src: "assets/img/ethno-yurtframe.jpg", alt: "Сборка юрты" },
+    { src: "assets/img/ethno-kokboru.jpg", alt: "Игроки кок-бору" },
     { src: "assets/img/ethno-07.jpg", alt: "Тайган" },
-    { src: "assets/img/ethno-04.jpg", alt: "Беркутчи" }
+    { src: "assets/img/tr-dinner.jpg", alt: "Дастархан в юрте" }
   ],
   reviews: {
     title: "Отзывы гостей",

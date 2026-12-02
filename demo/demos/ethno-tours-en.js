@@ -18,13 +18,13 @@ window.SITE = {
   seo: {
     title: "Nomad | Culture tours in Kyrgyzstan",
     description: "Kok-boru, eagle hunting, building a yurt and life with a nomad family. Small groups, local guides.",
-    shareImage: "assets/img/ethno-04.jpg"
+    shareImage: "assets/img/ethno-03.jpg"
   },
   hero: {
     eyebrow: "Nomad · with local families",
     title: "Culture tours in Kyrgyzstan",
     subtitle: "Kok-boru, eagle hunters, building a yurt and a night with a nomad family on the summer pastures. Living culture, not a museum.",
-    image: "assets/img/ethno-04.jpg",
+    image: "assets/img/ethno-03.jpg",
     badges: ["May to September", "Up to 10 guests", "Local families", "English · Русский"]
   },
   about: {
@@ -34,7 +34,7 @@ window.SITE = {
       "Our guides come from families who still keep horses, put up yurts and hunt with golden eagles. We do not stage shows for tourists. We take you where this is simply everyday life.",
       "Part of every tour price stays with the families who host you."
     ],
-    image: "assets/img/ethno-01.jpg",
+    image: "assets/img/ethno-eagle-portrait.jpg",
     stats: [ { value: "12", label: "partner families" }, { value: "2 000+", label: "guests" }, { value: "8", label: "years of tours" } ]
   },
   features: {
@@ -50,14 +50,14 @@ window.SITE = {
   toursIntro: { eyebrow: "Tours & prices", title: "Choose your experience", text: "Prices per person for groups of 4 or more." },
   tours: [
     {
-      name: "Build a yurt", tag: "For everyone", image: "assets/img/ethno-02.jpg",
+      name: "Build a yurt", tag: "For everyone", image: "assets/img/ethno-yurtframe.jpg",
       duration: "1 day", difficulty: "Easy", groupSize: "Up to 10", price: 60, priceNote: "per person",
       summary: "Put up a yurt with a local family: lattice walls, the tunduk crown, felt. Lunch inside the yurt you built.",
       includes: ["Transfer from Bishkek", "Guide", "Workshop", "Lunch"],
       dates: ["Daily, May to September"]
     },
     {
-      name: "Kok-boru and a village feast", tag: "Most popular", image: "assets/img/ethno-05.jpg",
+      name: "Kok-boru and a village feast", tag: "Most popular", image: "assets/img/ethno-kokboru.jpg",
       duration: "2 days / 1 night", difficulty: "Easy", groupSize: "Up to 10", price: 140, priceNote: "per person",
       summary: "A real kok-boru match, horse races, wrestling on horseback and a night in a yurt with a player's family.",
       itinerary: ["Leave Bishkek, lunch on the way.", "Kok-boru and traditional games.", "Dinner and a night in a yurt.", "Morning with the family, drive back."],
@@ -72,7 +72,7 @@ window.SITE = {
       includes: ["Transport", "Guide", "Hunting display", "Lunch"]
     },
     {
-      name: "Private ethno tour", image: "assets/img/ethno-09.jpg",
+      name: "Private ethno tour", image: "assets/img/ethno-06.jpg",
       duration: "Your choice", difficulty: "Any", groupSize: "1–20", price: "From $150 per group",
       summary: "A wedding, Nooruz, a nomad festival: we will match it to your dates."
     }
@@ -80,13 +80,13 @@ window.SITE = {
   galleryTitle: "Moments from our tours",
   gallery: [
     { src: "assets/img/ethno-03.jpg", alt: "Yurt crown with tassels" },
+    { src: "assets/img/ethno-kokboru2.jpg", alt: "Kok-boru at full gallop" },
     { src: "assets/img/ethno-06.jpg", alt: "Inside a red yurt" },
-    { src: "assets/img/ethno-08.jpg", alt: "Kok-boru at full gallop" },
-    { src: "assets/img/ethno-10.jpg", alt: "Grab at full speed" },
-    { src: "assets/img/ethno-02.jpg", alt: "Building a yurt" },
-    { src: "assets/img/ethno-05.jpg", alt: "Kok-boru players" },
+    { src: "assets/img/ethno-eagle.jpg", alt: "Golden eagle" },
+    { src: "assets/img/ethno-yurtframe.jpg", alt: "Building a yurt" },
+    { src: "assets/img/ethno-kokboru.jpg", alt: "Kok-boru players" },
     { src: "assets/img/ethno-07.jpg", alt: "Taigan hound" },
-    { src: "assets/img/ethno-04.jpg", alt: "Eagle hunter" }
+    { src: "assets/img/tr-dinner.jpg", alt: "Dastarkhan in the yurt" }
   ],
   reviews: {
     title: "Guest reviews",

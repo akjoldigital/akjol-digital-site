@@ -35,7 +35,7 @@ window.SITE = {
       "We are a team of local mountain guides who have walked these ranges since childhood.",
       "Our treks are paced so you enjoy the views, acclimatise properly and arrive at camp with energy to spare."
     ],
-    image: "assets/img/trek-04.jpg",
+    image: "assets/img/trek-river.jpg",
     stats: [ { value: "15", label: "routes" }, { value: "8", label: "guides" }, { value: "4.9★", label: "average rating" } ]
   },
   features: {
@@ -84,7 +84,7 @@ window.SITE = {
     {
       name: "High Pass Traverse",
       tag: "Challenging",
-      image: "assets/img/trek-07.jpg",
+      image: "assets/img/trek-01.jpg",
       duration: "6 days / 5 nights",
       difficulty: "Challenging",
       groupSize: "4-10 hikers",
@@ -107,14 +107,14 @@ window.SITE = {
   ],
   galleryTitle: "From the trail",
   gallery: [
-    { src: "assets/img/trek-03.jpg", alt: "Red canyon" },
+    { src: "assets/img/trek-03b.jpg", alt: "Red canyon" },
     { src: "assets/img/trek-06.jpg", alt: "Yurt under first snow" },
     { src: "assets/img/trek-08.jpg", alt: "Milky Way over the yurts" },
     { src: "assets/img/trek-10.jpg", alt: "Horse in a snowy forest" },
     { src: "assets/img/trek-02.jpg", alt: "Yurts by the waterfall" },
     { src: "assets/img/trek-05.jpg", alt: "Kel-Suu lake" },
-    { src: "assets/img/trek-07.jpg", alt: "Herder and horse in snow" },
-    { src: "assets/img/trek-04.jpg", alt: "Herder by the river" }
+    { src: "assets/img/trek-01.jpg", alt: "Ala-Kul lake" },
+    { src: "assets/img/trek-river.jpg", alt: "River in the gorge" }
   ],
   reviews: {
     title: "Hikers' reviews",

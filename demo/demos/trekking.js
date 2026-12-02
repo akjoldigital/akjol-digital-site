@@ -34,7 +34,7 @@ window.SITE = {
       "Мы — команда местных горных гидов, которые ходят по этим хребтам с детства.",
       "Темп походов позволяет наслаждаться видами, правильно акклиматизироваться и приходить в лагерь полными сил."
     ],
-    image: "assets/img/trek-04.jpg",
+    image: "assets/img/trek-river.jpg",
     stats: [ { value: "15", label: "маршрутов" }, { value: "8", label: "гидов" }, { value: "4.9★", label: "средняя оценка" } ]
   },
   features: {
@@ -70,7 +70,7 @@ window.SITE = {
       dates: ["Каждую среду и субботу, июнь–сентябрь"]
     },
     {
-      name: "Траверс через высокие перевалы", tag: "Сложный", image: "assets/img/trek-07.jpg",
+      name: "Траверс через высокие перевалы", tag: "Сложный", image: "assets/img/trek-01.jpg",
       duration: "6 дней / 5 ночей", difficulty: "Сложный", groupSize: "4–10 человек", price: 690, priceNote: "за человека",
       summary: "Два перевала выше 4 000 м, из долины в долину, ночёвки в палатках и у чабанов.",
       itinerary: ["Прибытие и брифинг.", "Переход к первому лагерю.", "Акклиматизационный выход.", "Первый перевал (4 050 м).", "Второй перевал и горячие источники.", "Спуск и трансфер обратно."],
@@ -85,14 +85,14 @@ window.SITE = {
   ],
   galleryTitle: "С тропы",
   gallery: [
-    { src: "assets/img/trek-03.jpg", alt: "Красный каньон" },
+    { src: "assets/img/trek-03b.jpg", alt: "Красный каньон" },
     { src: "assets/img/trek-06.jpg", alt: "Юрта под первым снегом" },
     { src: "assets/img/trek-08.jpg", alt: "Млечный Путь над юртами" },
     { src: "assets/img/trek-10.jpg", alt: "Лошадь в зимнем лесу" },
     { src: "assets/img/trek-02.jpg", alt: "Юрты у водопада" },
     { src: "assets/img/trek-05.jpg", alt: "Озеро Кель-Суу" },
-    { src: "assets/img/trek-07.jpg", alt: "Пастух и лошадь в снегу" },
-    { src: "assets/img/trek-04.jpg", alt: "Пастух у реки" }
+    { src: "assets/img/trek-01.jpg", alt: "Озеро Ала-Кёль" },
+    { src: "assets/img/trek-river.jpg", alt: "Река в ущелье" }
   ],
   reviews: {
     title: "Отзывы туристов",

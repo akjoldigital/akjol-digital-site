@@ -70,14 +70,14 @@ window.SITE = {
       excludes: ["Ужин ($7)"]
     },
     {
-      name: "Беркутчи и юртовщики", tag: "Полдня", image: "assets/img/ethno-04.jpg",
+      name: "Беркутчи и юртовщики", tag: "Полдня", image: "assets/img/ethno-eagle.jpg",
       duration: "4 часа", difficulty: "Для всех", groupSize: "до 6 гостей", price: 35, priceNote: "за человека",
       summary: "Показ охоты с беркутом и мастерская юрт в селе Кызыл-Туу.",
       includes: ["Трансфер", "Показ беркутчи", "Мастерская юрт"],
       excludes: ["Сувениры"]
     },
     {
-      name: "Каньон Сказка и пляж", tag: "Полдня", image: "assets/img/guest-skazka.jpg",
+      name: "Каньон Сказка и пляж", tag: "Полдня", image: "assets/img/guest-skazka-b.jpg",
       duration: "5 часов", difficulty: "Лёгкая прогулка", groupSize: "до 6 гостей", price: 25, priceNote: "за человека",
       summary: "Прогулка по красным скалам каньона Сказка и купание на южном берегу Иссык-Куля.",
       includes: ["Трансфер", "Вода", "Входной билет"],
@@ -90,7 +90,7 @@ window.SITE = {
     { src: "assets/img/gh-beach.jpg", alt: "Южный берег Иссык-Куля" },
     { src: "assets/img/gh-room.jpg", alt: "Номер с видом на сад" },
     { src: "assets/img/gh-courtyard.jpg", alt: "Вечер в саду" },
-    { src: "assets/img/guest-skazka.jpg", alt: "Каньон Сказка" },
+    { src: "assets/img/guest-skazka-b.jpg", alt: "Каньон Сказка" },
     { src: "assets/img/gh-breakfast.jpg", alt: "Домашний завтрак" }
   ],
   reviews: {

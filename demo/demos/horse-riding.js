@@ -18,13 +18,13 @@ window.SITE = {
   seo: {
     title: "Дикая Грива | Конные туры в горах",
     description: "Конные туры в малых группах от 1 до 7 дней: высокогорные озёра, юрты кочевников и местные гиды. Бронируйте напрямую у местного оператора.",
-    shareImage: "assets/img/horse-01.jpg", favicon: ""
+    shareImage: "assets/img/horse-06.jpg", favicon: ""
   },
   hero: {
     eyebrow: "Местная семейная компания · с 2012 года",
     title: "Верхом через дикие долины к горным озёрам",
     subtitle: "Конные туры в малых группах с местными конюхами, ночёвки в юртах и свежая горная еда. Новички — добро пожаловать.",
-    image: "assets/img/horse-01.jpg",
+    image: "assets/img/horse-06.jpg",
     badges: ["Спокойные, обученные лошади", "Группы до 8 человек", "Шлемы включены", "Бесплатная отмена за 30 дней"]
   },
   about: {
@@ -56,14 +56,14 @@ window.SITE = {
   },
   tours: [
     {
-      name: "Конная прогулка по долине", tag: "Для новичков", image: "assets/img/horse-02.jpg",
+      name: "Конная прогулка по долине", tag: "Для новичков", image: "assets/img/horse-08.jpg",
       duration: "4 часа", difficulty: "Начальный", groupSize: "1–8 всадников", price: 45, priceNote: "за человека",
       summary: "Спокойная прогулка по цветущим лугам к смотровой площадке над долиной и чай в лагере пастухов.",
       includes: ["Лошадь и седло", "Местный гид", "Шлем", "Чай и закуски"],
       excludes: ["Трансфер из города"]
     },
     {
-      name: "3 дня к горному озеру", tag: "Самый популярный", image: "assets/img/horse-05.jpg",
+      name: "3 дня к горному озеру", tag: "Самый популярный", image: "assets/img/horse-05b.jpg",
       duration: "3 дня / 2 ночи", difficulty: "Подходит новичкам", groupSize: "2–8 всадников", price: 290, priceNote: "за человека",
       summary: "Перевал, бирюзовое горное озеро и две ночи в юртах кочевников.",
       itinerary: [
@@ -94,14 +94,14 @@ window.SITE = {
   ],
   galleryTitle: "Жизнь на тропе",
   gallery: [
-    { src: "assets/img/horse-03.jpg", alt: "Всадники с флагом на гребне" },
+    { src: "assets/img/horse-canyon.jpg", alt: "Долина реки с высоты" },
     { src: "assets/img/horse-06.jpg", alt: "Вид между ушей лошади" },
     { src: "assets/img/horse-08.jpg", alt: "Кобыла с жеребёнком у ручья" },
     { src: "assets/img/horse-09.jpg", alt: "Осенняя долина" },
-    { src: "assets/img/horse-10.jpg", alt: "Привал на осенней степи" },
+    { src: "assets/img/horse-rest.jpg", alt: "Привал на осенней степи" },
     { src: "assets/img/horse-04.jpg", alt: "Юрточный лагерь" },
-    { src: "assets/img/horse-02.jpg", alt: "Белая лошадь под хребтом" },
-    { src: "assets/img/horse-05.jpg", alt: "Всадник над озером" }
+    { src: "assets/img/horse-valley.jpg", alt: "Долина под хребтом" },
+    { src: "assets/img/horse-05b.jpg", alt: "Всадник над долиной" }
   ],
   reviews: {
     title: "Что говорят наши гости",
