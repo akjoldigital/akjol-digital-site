@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo site by Ak Jol Digital</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .akjol-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#1d1f1c;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:10px 16px;display:flex;justify-content:center;gap:14px;align-items:center;flex-wrap:wrap}
+    .akjol-bar a{color:#fff;font-weight:600}
+    .akjol-bar a.go{background:#c4562a;padding:6px 12px;border-radius:5px;text-decoration:none}
+    body{padding-bottom:52px}
+    .wa-float{bottom:64px!important}
+    @media(max-width:700px){body{padding-bottom:96px}.wa-float{bottom:118px!important}}
+  </style>
+  <script src="config.js"></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <noscript><p style="padding:2rem;text-align:center">Please turn on JavaScript to see this site.</p></noscript>
+  <div id="app"></div>
+  <div class="akjol-bar"><span id="akText">This is a demo site by Ak Jol Digital. Names and contacts are made up.</span>
+    <a href="/#request" class="go" id="akGo">I want a site like this</a> <a href="/" id="akBack">← Back</a></div>
+  <script>
+  (function () {
+    // Demos open in English; ?lang=ru shows the Russian version (switch in the demo's header).
+    var ru = false; try { ru = new URLSearchParams(location.search).get("lang") === "ru"; } catch (e) {}
+    if (ru) {
+      document.documentElement.lang = "ru";
+      document.getElementById("akText").textContent = "Это демо-сайт от Ak Jol Digital. Названия и контакты вымышлены.";
+      document.getElementById("akGo").textContent = "Хочу такой сайт";
+      document.getElementById("akBack").textContent = "← Назад";
+    }
+  })();
+  </script>
+</body>
+</html>

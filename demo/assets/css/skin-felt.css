@@ -1,0 +1,110 @@
+/* Skin: FELT (ethno tours) — warm heritage. Prata + Source Sans 3, cream and madder brown,
+   wide photo at the top with the headline on a solid cream panel below it. */
+@import url("https://fonts.googleapis.com/css2?family=Prata&family=Source+Sans+3:wght@400;600&display=swap");
+
+html.skin-felt{--font-head:"Prata",Georgia,serif;--font-body:"Source Sans 3",system-ui,sans-serif;--radius:0;--shadow:none;--line:#e4d9c8;--muted:#6f6158;--maxw:1160px}
+.skin-felt body{font-size:17px;line-height:1.72}
+.skin-felt h1,.skin-felt h2,.skin-felt h3{font-weight:400;line-height:1.15}
+.skin-felt h2{font-size:clamp(1.9rem,4vw,2.7rem);color:var(--ink)}
+.skin-felt h3{font-size:1.35rem}
+.skin-felt section{padding:112px 0}
+.skin-felt section.alt{background:var(--soft)}
+.skin-felt .eyebrow{font-weight:600;font-size:.74rem;letter-spacing:.2em;color:var(--accent);margin-bottom:1rem}
+.skin-felt .lead{font-size:1.06rem}
+
+/* buttons */
+.skin-felt .btn{border-radius:0;font-weight:600;font-size:.9rem;letter-spacing:.04em;padding:1em 1.7em;border-width:1px}
+.skin-felt .btn:hover{transform:none}
+.skin-felt .btn-primary{background:var(--primary);color:#fff}
+.skin-felt .btn-primary:hover{background:var(--primary-dark)}
+.skin-felt .btn-dark{background:var(--primary)}
+.skin-felt .btn-outline{color:var(--primary);border-color:var(--primary)}
+
+/* header */
+.skin-felt .site-header,.skin-felt .site-header.solid{background:var(--bg);box-shadow:none;border-bottom:1px solid var(--line)}
+.skin-felt .brand,.skin-felt .nav-links a,.skin-felt .menu-btn{color:var(--ink)}
+.skin-felt .brand{font-weight:400;font-size:1.45rem}
+.skin-felt .nav-links a{font-weight:400}
+.skin-felt .nav-links a:hover{color:var(--accent)}
+
+/* hero: photo first, headline on a solid cream panel that overlaps its lower edge */
+.skin-felt .hero{display:block;min-height:0;padding:64px 0 24px;color:var(--ink);background-color:var(--bg);background-size:0 0}
+.skin-felt .hero::before{position:static;display:block;height:min(68vh,640px);min-height:300px;background:none;background-image:inherit;background-size:cover;background-position:center 35%}
+.skin-felt .hero .wrap{position:relative;max-width:760px;margin:-150px 0 0 max(16px,calc((100vw - var(--maxw))/2 + 16px));padding:56px 64px 32px 0;background:var(--bg)}
+.skin-felt .hero .wrap::before{content:"";position:absolute;top:0;bottom:0;right:100%;width:max(16px,calc((100vw - var(--maxw))/2 + 16px));background:var(--bg)}
+.skin-felt .hero .eyebrow{color:var(--accent)!important;opacity:1!important}
+.skin-felt .hero h1{font-size:clamp(2.3rem,5vw,4rem);text-shadow:none;margin-bottom:.45em}
+.skin-felt .hero p{font-size:1.12rem;color:var(--muted);max-width:540px;opacity:1}
+.skin-felt .hero-actions{margin-top:2rem}
+.skin-felt .badges{display:none}
+
+/* about */
+.skin-felt .about-grid img{aspect-ratio:4/5}
+.skin-felt .stats{gap:0;margin-top:2.2rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.skin-felt .stat{background:none;border-radius:0;text-align:left;padding:16px 0}
+.skin-felt .stat+.stat{padding-left:18px;border-left:1px solid var(--line)}
+.skin-felt .stat b{color:var(--primary);font-weight:400;font-size:2rem;white-space:nowrap}
+@media(min-width:860px){.skin-felt .about-grid{gap:88px}}
+
+/* features: centred, small ruled icon */
+.skin-felt .features{gap:40px;margin-top:3.5rem}
+.skin-felt .feature{background:none;border:0;border-radius:0;padding:0;text-align:center}
+.skin-felt .feature .ico{background:none;color:var(--accent);border:1px solid var(--line);border-radius:50%;width:60px;height:60px;margin:0 auto 18px}
+.skin-felt .feature .ico svg{stroke-width:1.5}
+
+/* tours: alternating photo / text rows */
+.skin-felt .tours{grid-template-columns:1fr!important;gap:96px;margin-top:4rem}
+.skin-felt .tour{background:none;box-shadow:none;border-radius:0;overflow:visible}
+.skin-felt .tour-img img{aspect-ratio:3/2}
+.skin-felt .tag{background:var(--bg);color:var(--primary);border-radius:0;font-weight:600;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;top:16px;left:16px;padding:.45em 1em}
+.skin-felt .tour-body{padding:26px 0 0}
+.skin-felt .tour-body h3{font-size:1.9rem}
+.skin-felt .meta li::before{color:var(--accent)}
+.skin-felt .price b{font-weight:400;color:var(--primary)}
+.skin-felt details.more summary{color:var(--primary);font-weight:600}
+.skin-felt .tour-actions{max-width:440px}
+@media(min-width:860px){
+  .skin-felt .tour{flex-direction:row;gap:64px;align-items:center}
+  .skin-felt .tour-img{flex:0 0 55%}
+  .skin-felt .tour-body{padding:0}
+  .skin-felt .tour:nth-child(even){flex-direction:row-reverse}
+}
+
+/* gallery: two large, then smaller */
+.skin-felt .gallery{gap:8px;margin-top:3rem}
+.skin-felt .gallery button{border-radius:0}
+.skin-felt .gallery button:hover img{transform:none;opacity:.9}
+@media(min-width:1040px){.skin-felt .gallery button:nth-child(1),.skin-felt .gallery button:nth-child(2){grid-column:span 2}.skin-felt .gallery button:nth-child(1) img,.skin-felt .gallery button:nth-child(2) img{aspect-ratio:2/1}}
+
+/* reviews */
+.skin-felt .rating-summary{border-radius:0;box-shadow:none;background:none;border:1px solid var(--line)}
+.skin-felt .stars{color:var(--accent)}
+.skin-felt .reviews{gap:48px;margin-top:3.2rem}
+.skin-felt .review{background:none;border:0;border-radius:0;padding:0;text-align:center}
+.skin-felt .review blockquote{font-family:var(--font-head);font-size:1.22rem;line-height:1.55}
+.skin-felt .review figcaption{font-weight:600}
+
+/* faq, contact, cta, footer */
+.skin-felt .faq summary{font-family:var(--font-head);font-weight:400;font-size:1.2rem}
+.skin-felt .faq summary::after{color:var(--accent);font-weight:300}
+.skin-felt .contact-card,.skin-felt .map{border-radius:0;box-shadow:none;border:1px solid var(--line);background:var(--bg)}
+.skin-felt .contact-list svg{stroke:var(--accent);stroke-width:1.5}
+.skin-felt .form input,.skin-felt .form select,.skin-felt .form textarea{border-radius:0;background:#fff}
+.skin-felt .cta-band{background:var(--primary);padding:120px 0}
+.skin-felt .cta-band h2{color:#fff}
+.skin-felt .cta-band .btn-primary{background:var(--bg);color:var(--ink)}
+.skin-felt footer{background:var(--primary-dark)}
+.skin-felt .social a{border-radius:0}
+
+@media(max-width:860px){
+  .skin-felt section{padding:80px 0}
+  .skin-felt .hero::before{height:56vh}
+  .skin-felt .hero .wrap{width:auto;margin:-64px 16px 0;padding:32px 24px 8px;max-width:none}
+  .skin-felt .hero .wrap::before{display:none}
+  .skin-felt .tours{gap:64px}
+  .skin-felt .stat b{font-size:1.5rem}
+  .skin-felt .stat+.stat{padding-left:10px}
+}
+.skin-felt .btn-wa{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.skin-felt .btn-wa:hover{background:var(--ink);color:var(--bg)}
+html[data-theme="dark"].skin-felt .btn-outline{color:var(--ink);border-color:var(--line)}

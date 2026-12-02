@@ -1,0 +1,104 @@
+/* Skin: STEPPE (yurt camp, Tash Rabat) — calm and wide. Forum + Onest, stone and steppe green,
+   full-width photo on top and a solid two-column intro band beneath it. */
+@import url("https://fonts.googleapis.com/css2?family=Forum&family=Onest:wght@400;500;600&display=swap");
+
+html.skin-steppe{--font-head:"Forum",Georgia,serif;--font-body:"Onest",system-ui,sans-serif;--radius:0;--shadow:none;--line:#dcd8cd;--muted:#62665e;--maxw:1200px}
+.skin-steppe body{font-size:16.5px;line-height:1.72}
+.skin-steppe h1,.skin-steppe h2,.skin-steppe h3{font-weight:400;line-height:1.1;letter-spacing:.005em}
+.skin-steppe h2{font-size:clamp(2.1rem,4.2vw,3.1rem)}
+.skin-steppe h3{font-size:1.55rem}
+.skin-steppe section{padding:112px 0}
+.skin-steppe section.alt{background:var(--soft)}
+.skin-steppe .eyebrow{font-weight:500;font-size:.74rem;letter-spacing:.22em;color:var(--accent);margin-bottom:1rem}
+.skin-steppe .center{text-align:center}
+
+/* buttons */
+.skin-steppe .btn{border-radius:0;font-weight:500;font-size:.88rem;letter-spacing:.06em;padding:1em 1.7em;border-width:1px}
+.skin-steppe .btn:hover{transform:none}
+.skin-steppe .btn-primary{background:var(--primary);color:#fff}
+.skin-steppe .btn-primary:hover{background:var(--primary-dark)}
+.skin-steppe .btn-dark{background:var(--primary)}
+.skin-steppe .btn-outline{color:var(--ink);border-color:var(--line)}
+.skin-steppe .btn-outline:hover{border-color:var(--ink)}
+.skin-steppe .btn-wa{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.skin-steppe .btn-wa:hover{background:var(--ink);color:var(--bg)}
+
+/* header */
+.skin-steppe .site-header,.skin-steppe .site-header.solid{background:var(--bg);box-shadow:none;border-bottom:1px solid var(--line)}
+.skin-steppe .brand,.skin-steppe .nav-links a,.skin-steppe .menu-btn{color:var(--ink)}
+.skin-steppe .brand{font-weight:400;font-size:1.55rem;letter-spacing:.02em}
+.skin-steppe .nav-links a{font-weight:500;font-size:.86rem}
+.skin-steppe .nav-links a:hover{color:var(--accent)}
+
+/* hero: wide photo first, then a solid band with the headline left and the text right */
+.skin-steppe .hero{display:block;min-height:0;padding:64px 0 0;color:var(--ink);background-color:var(--bg);background-size:0 0}
+.skin-steppe .hero::before{position:static;display:block;width:calc(100% - 32px);max-width:calc(var(--maxw) - 32px);margin:28px auto 0;height:min(52vh,520px);min-height:260px;background:none;background-image:inherit;background-size:cover;background-position:center 55%}
+.skin-steppe .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:20px 72px;align-items:end;padding-top:64px;padding-bottom:88px;border-bottom:1px solid var(--line)}
+.skin-steppe .hero .eyebrow{grid-column:1/-1;color:var(--accent)!important;opacity:1!important;margin:0}
+.skin-steppe .hero h1{grid-column:1;grid-row:2/4;font-size:clamp(2.5rem,5.2vw,4.4rem);text-shadow:none;margin:0}
+.skin-steppe .hero p{grid-column:2;font-size:1.08rem;color:var(--muted);opacity:1;margin:0}
+.skin-steppe .hero-actions{grid-column:2;margin-top:6px}
+.skin-steppe .badges{display:none}
+
+/* about */
+.skin-steppe .about-grid img{aspect-ratio:3/4}
+.skin-steppe .stats{gap:0;margin-top:2.2rem;border-top:1px solid var(--line)}
+.skin-steppe .stat{background:none;border-radius:0;text-align:left;padding:18px 0 0}
+.skin-steppe .stat b{font-weight:400;font-size:2.2rem;color:var(--ink);white-space:nowrap}
+.skin-steppe .stat span{font-size:.78rem}
+@media(min-width:860px){.skin-steppe .about-grid{gap:96px}}
+
+/* features: quiet columns with a short accent rule */
+.skin-steppe .features{gap:48px 36px;margin-top:3.5rem;text-align:left}
+.skin-steppe .feature{background:none;border:0;border-radius:0;padding:0}
+.skin-steppe .feature::before{content:"";display:block;width:32px;height:1px;background:var(--accent);margin-bottom:22px}
+.skin-steppe .feature .ico{display:none}
+.skin-steppe .feature h3{font-size:1.4rem}
+
+/* yurts and trips: three square photos, text centred under them */
+.skin-steppe .tours{gap:64px 32px;margin-top:3.5rem}
+.skin-steppe .tour{background:none;box-shadow:none;border-radius:0;overflow:visible;text-align:center}
+.skin-steppe .tour-img img{aspect-ratio:1/1}
+.skin-steppe .tag{background:var(--bg);color:var(--ink);border-radius:0;font-weight:500;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;top:14px;left:14px}
+.skin-steppe .tour-body{padding:24px 0 0}
+.skin-steppe .meta,.skin-steppe .price{justify-content:center}
+.skin-steppe .meta li::before{color:var(--accent)}
+.skin-steppe .price b{font-weight:400}
+.skin-steppe details.more{text-align:left}
+.skin-steppe details.more summary{font-weight:500;color:var(--ink);text-align:center}
+
+/* gallery */
+.skin-steppe .gallery{gap:6px;margin-top:3rem}
+.skin-steppe .gallery button{border-radius:0}
+.skin-steppe .gallery img{aspect-ratio:4/3}
+.skin-steppe .gallery button:hover img{transform:none;opacity:.9}
+@media(min-width:1040px){.skin-steppe .gallery{grid-template-columns:repeat(3,1fr)}}
+
+/* reviews */
+.skin-steppe .rating-summary{border-radius:0;box-shadow:none;background:none;border:1px solid var(--line)}
+.skin-steppe .stars{color:var(--accent)}
+.skin-steppe .reviews{gap:48px;margin-top:3rem}
+.skin-steppe .review{background:none;border:0;border-radius:0;padding:0;text-align:center}
+.skin-steppe .review blockquote{font-family:var(--font-head);font-size:1.35rem;line-height:1.5}
+.skin-steppe .review figcaption{font-weight:500}
+
+/* faq, contact, cta, footer */
+.skin-steppe .faq summary{font-family:var(--font-head);font-weight:400;font-size:1.3rem}
+.skin-steppe .faq summary::after{color:var(--accent);font-weight:300}
+.skin-steppe .contact-card,.skin-steppe .map{border-radius:0;box-shadow:none;border:1px solid var(--line)}
+.skin-steppe .contact-list svg{stroke:var(--accent);stroke-width:1.5}
+.skin-steppe .contact-list a{font-weight:500}
+.skin-steppe .form input,.skin-steppe .form select,.skin-steppe .form textarea{border-radius:0}
+.skin-steppe .cta-band{background:var(--primary);padding:120px 0}
+.skin-steppe .cta-band h2{font-size:clamp(2.2rem,5vw,3.4rem)}
+.skin-steppe .cta-band .btn-primary,.skin-steppe .cta-band .btn-wa{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.skin-steppe footer{background:var(--primary-dark)}
+.skin-steppe .social a{border-radius:0}
+
+@media(max-width:860px){
+  .skin-steppe section{padding:80px 0}
+  .skin-steppe .hero::before{height:46vh;margin-top:16px}
+  .skin-steppe .hero .wrap{grid-template-columns:1fr;padding-top:40px;padding-bottom:56px}
+  .skin-steppe .hero h1,.skin-steppe .hero p,.skin-steppe .hero-actions{grid-column:1;grid-row:auto}
+  .skin-steppe .stat b{font-size:1.6rem}
+}

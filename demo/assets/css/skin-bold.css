@@ -1,0 +1,107 @@
+/* Skin: BOLD (trekking) — clean alpine modern. One family (Inter Tight / Inter), white and slate,
+   split hero with the photo on its own half, thin rules, portrait tour photos. */
+@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&display=swap");
+
+html.skin-bold{--font-head:"Inter Tight",system-ui,sans-serif;--font-body:"Inter",system-ui,sans-serif;--radius:2px;--shadow:none;--line:#e3e6e6;--muted:#5d666b;--maxw:1200px}
+.skin-bold body{font-size:16px;line-height:1.7}
+.skin-bold h1,.skin-bold h2,.skin-bold h3{font-weight:500;letter-spacing:-.025em;line-height:1.08}
+.skin-bold h2{font-size:clamp(1.9rem,3.8vw,2.8rem);max-width:720px}
+.skin-bold h3{font-size:1.2rem;letter-spacing:-.01em}
+.skin-bold section{padding:112px 0}
+.skin-bold section.alt{background:var(--soft)}
+.skin-bold .center{text-align:left}
+.skin-bold .center .lead{margin-left:0}
+.skin-bold .eyebrow{font-weight:500;font-size:.78rem;letter-spacing:.06em;text-transform:none;color:var(--accent);margin-bottom:1rem}
+.skin-bold .lead{font-size:1.05rem}
+
+/* buttons */
+.skin-bold .btn{border-radius:2px;font-weight:500;font-size:.92rem;padding:.95em 1.5em;border-width:1px}
+.skin-bold .btn:hover{transform:none}
+.skin-bold .btn-primary{background:var(--primary);color:#fff}
+.skin-bold .btn-primary:hover{background:var(--primary-dark)}
+.skin-bold .btn-dark{background:var(--primary)}
+.skin-bold .btn-outline{color:var(--ink);border-color:var(--line)}
+.skin-bold .btn-outline:hover{border-color:var(--ink)}
+
+/* header */
+.skin-bold .site-header,.skin-bold .site-header.solid{background:var(--bg);box-shadow:none;border-bottom:1px solid var(--line)}
+.skin-bold .brand,.skin-bold .nav-links a,.skin-bold .menu-btn{color:var(--ink)}
+.skin-bold .brand{font-weight:600;letter-spacing:-.02em}
+.skin-bold .nav-links a{font-weight:500;font-size:.9rem}
+.skin-bold .nav-links a:hover{color:var(--accent)}
+
+/* hero: split. Text on white, photo fills the right half */
+.skin-bold .hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:min(92vh,860px);padding:64px 0 0;color:var(--ink);background-color:var(--bg);background-size:0 0}
+.skin-bold .hero::before{position:static;grid-column:2;grid-row:1;align-self:stretch;background:none;background-image:inherit;background-size:cover;background-position:center}
+.skin-bold .hero .wrap{grid-column:1;grid-row:1;max-width:none;margin:0;padding:72px 64px 72px max(16px,calc((100vw - var(--maxw))/2 + 16px))}
+.skin-bold .hero .eyebrow{color:var(--accent)!important;opacity:1!important}
+.skin-bold .hero h1{font-size:clamp(2.4rem,4.6vw,4.2rem);text-shadow:none;max-width:560px;margin-bottom:.5em}
+.skin-bold .hero p{font-size:1.1rem;color:var(--muted);max-width:460px;opacity:1}
+.skin-bold .hero-actions{margin-top:2rem}
+.skin-bold .badges{display:none}
+
+/* about */
+.skin-bold .about-grid img{aspect-ratio:1/1;border-radius:2px}
+.skin-bold .stats{gap:32px;margin-top:2.4rem}
+.skin-bold .stat{background:none;border-radius:0;text-align:left;padding:16px 0 0;border-top:1px solid var(--ink)}
+.skin-bold .stat b{color:var(--ink);font-size:2rem;font-weight:500;letter-spacing:-.03em;white-space:nowrap}
+@media(min-width:860px){.skin-bold .about-grid{gap:88px}}
+
+/* features: line icons, no tiles */
+.skin-bold .features{gap:48px 32px;margin-top:3.5rem}
+.skin-bold .feature{background:none;border:0;border-radius:0;padding:0}
+.skin-bold .feature .ico{background:none;color:var(--accent);width:auto;height:auto;border-radius:0;display:block;margin-bottom:18px}
+.skin-bold .feature .ico svg{width:28px;height:28px;stroke-width:1.5}
+
+/* tours: three portrait photos per row, text below */
+.skin-bold .tours{gap:56px 28px;margin-top:3.5rem}
+.skin-bold .tour{background:none;box-shadow:none;border-radius:0;overflow:visible}
+.skin-bold .tour-img img{aspect-ratio:4/5;border-radius:2px}
+.skin-bold .tag{background:var(--bg);color:var(--ink);border-radius:2px;font-weight:500;font-size:.74rem;top:14px;left:14px}
+.skin-bold .tour-body{padding:22px 0 0}
+.skin-bold .meta li::before{content:"/ ";color:var(--line)}
+.skin-bold .meta li:first-child::before{content:""}
+.skin-bold .price b{font-weight:500;letter-spacing:-.03em}
+.skin-bold details.more summary{font-weight:500;color:var(--ink)}
+.skin-bold .tour-actions .btn{font-size:.85rem}
+
+/* gallery: plain grid */
+.skin-bold .gallery{gap:4px;margin-top:3rem}
+.skin-bold .gallery button{border-radius:0}
+.skin-bold .gallery img{aspect-ratio:3/2}
+.skin-bold .gallery button:hover img{transform:none;opacity:.88}
+@media(min-width:1040px){.skin-bold .gallery{grid-template-columns:repeat(3,1fr)}}
+
+/* reviews */
+.skin-bold .rating-summary{border-radius:2px;box-shadow:none;border:1px solid var(--line);background:none}
+.skin-bold .stars{color:var(--ink)}
+.skin-bold .reviews{gap:40px;margin-top:3rem}
+.skin-bold .review{background:none;border:0;border-top:1px solid var(--ink);border-radius:0;padding:24px 0 0}
+.skin-bold .review blockquote{font-size:1.08rem;line-height:1.6}
+.skin-bold .review figcaption{font-weight:500}
+
+/* faq, contact, cta, footer */
+.skin-bold .faq{margin-left:0}
+.skin-bold .faq summary{font-weight:500}
+.skin-bold .faq summary::after{color:var(--ink);font-weight:300}
+.skin-bold .contact-card,.skin-bold .map{border-radius:2px;box-shadow:none;border:1px solid var(--line)}
+.skin-bold .contact-list svg{stroke:var(--accent);stroke-width:1.5}
+.skin-bold .contact-list a{font-weight:500}
+.skin-bold .form input,.skin-bold .form select,.skin-bold .form textarea{border-radius:2px}
+.skin-bold .form label{font-weight:500}
+.skin-bold .cta-band{background:var(--primary);text-align:left;padding:120px 0}
+.skin-bold .cta-band p{margin-left:0}
+.skin-bold .cta-band .btn-primary{background:#fff;color:#16191b}
+.skin-bold footer{background:var(--primary-dark)}
+.skin-bold .social a{border-radius:2px}
+
+@media(max-width:860px){
+  .skin-bold section{padding:80px 0}
+  .skin-bold .hero{grid-template-columns:1fr;min-height:0}
+  .skin-bold .hero .wrap{grid-column:1;grid-row:1;padding:48px 16px 40px}
+  .skin-bold .hero::before{grid-column:1;grid-row:2;height:62vw;min-height:260px}
+  .skin-bold .stats{gap:16px}
+  .skin-bold .stat b{font-size:1.5rem}
+}
+.skin-bold .btn-wa{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.skin-bold .btn-wa:hover{background:var(--ink);color:var(--bg)}

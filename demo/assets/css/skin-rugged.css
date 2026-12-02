@@ -1,0 +1,111 @@
+/* Skin: RUGGED (horse riding) — quiet editorial. Cormorant Garamond + Jost, stone palette,
+   text-only hero with a wide photo below it, lots of air. */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap");
+
+html.skin-rugged{--font-head:"Cormorant Garamond",Georgia,serif;--font-body:"Jost",system-ui,sans-serif;--radius:0;--shadow:none;--line:#ddd5c8;--muted:#6b645b;--maxw:1180px}
+.skin-rugged body{font-size:16.5px;line-height:1.75;font-weight:300;letter-spacing:.01em}
+.skin-rugged b,.skin-rugged strong{font-weight:500}
+.skin-rugged h1,.skin-rugged h2,.skin-rugged h3{font-weight:500;letter-spacing:0;line-height:1.1}
+.skin-rugged h2{font-size:clamp(2.1rem,4.4vw,3.2rem)}
+.skin-rugged h3{font-size:1.6rem}
+.skin-rugged section{padding:120px 0}
+.skin-rugged section.alt{background:var(--soft)}
+.skin-rugged .eyebrow{font-family:var(--font-body);font-weight:400;font-size:.72rem;letter-spacing:.28em;color:var(--muted);margin-bottom:1.2rem}
+.skin-rugged .lead{font-size:1.05rem}
+
+/* buttons: thin, quiet */
+.skin-rugged .btn{border-radius:0;font-weight:400;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;padding:1.2em 2em;border-width:1px}
+.skin-rugged .btn:hover{transform:none}
+.skin-rugged .btn-primary{background:var(--primary);color:#fff}
+.skin-rugged .btn-primary:hover{background:var(--primary-dark)}
+.skin-rugged .btn-dark{background:var(--primary)}
+.skin-rugged .btn-outline{color:var(--ink);border-color:var(--ink)}
+.skin-rugged .btn svg{display:none}
+
+/* header: always solid, hairline */
+.skin-rugged .site-header,.skin-rugged .site-header.solid{background:var(--bg);box-shadow:none;border-bottom:1px solid var(--line)}
+.skin-rugged .brand,.skin-rugged .nav-links a,.skin-rugged .menu-btn{color:var(--ink)}
+.skin-rugged .brand{font-weight:600;font-size:1.5rem}
+.skin-rugged .nav-links a{font-weight:400;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase}
+.skin-rugged .nav .btn{padding:.9em 1.4em}
+
+/* hero: centred text on stone, the photo sits below it, never under the words */
+.skin-rugged .hero{display:block;min-height:0;padding:170px 0 0;color:var(--ink);background-color:var(--bg);background-size:0 0;text-align:center}
+.skin-rugged .hero::before{display:none}
+.skin-rugged .hero::after{content:"";display:block;height:72vh;min-height:360px;margin-top:96px;background-image:inherit;background-size:cover;background-position:center 60%}
+.skin-rugged .hero .wrap{display:flex;flex-direction:column;align-items:center}
+.skin-rugged .hero .eyebrow{color:var(--muted)!important;opacity:1!important}
+.skin-rugged .hero h1{font-size:clamp(2.6rem,6.4vw,5rem);max-width:880px;text-shadow:none;margin-bottom:.4em}
+.skin-rugged .hero p{font-size:1.08rem;max-width:520px;color:var(--muted);opacity:1}
+.skin-rugged .hero-actions{justify-content:center;margin-top:2.2rem;gap:14px}
+.skin-rugged .badges{display:none}
+
+/* about */
+.skin-rugged .about-grid img{aspect-ratio:4/5}
+.skin-rugged .stats{gap:0;margin-top:2.4rem;border-top:1px solid var(--line)}
+.skin-rugged .stat{background:none;border-radius:0;text-align:left;padding:18px 0 0}
+.skin-rugged .stat b{font-size:2.4rem;font-weight:500;color:var(--ink);white-space:nowrap}
+.skin-rugged .stat span{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+@media(min-width:860px){.skin-rugged .about-grid{gap:96px}}
+
+/* features: plain text columns */
+.skin-rugged .center{text-align:center}
+.skin-rugged .features{gap:48px 40px;margin-top:3.5rem;text-align:left}
+.skin-rugged .feature{background:none;border:0;border-radius:0;padding:24px 0 0;border-top:1px solid var(--line)}
+.skin-rugged .feature .ico{display:none}
+.skin-rugged .feature h3{font-size:1.45rem}
+
+/* tours: two wide columns, photo then text, no boxes */
+.skin-rugged .tours{gap:80px 56px;margin-top:4rem}
+@media(min-width:700px){.skin-rugged .tours{grid-template-columns:1fr 1fr}}
+.skin-rugged .tour{background:none;box-shadow:none;border-radius:0;overflow:visible}
+.skin-rugged .tour-img img{aspect-ratio:4/3}
+.skin-rugged .tag{background:var(--bg);color:var(--ink);border-radius:0;font-weight:400;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;top:16px;left:16px;padding:.5em 1em}
+.skin-rugged .tour-body{padding:28px 0 0}
+.skin-rugged .tour-body h3{font-size:1.9rem}
+.skin-rugged .meta{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.skin-rugged .meta li::before{content:"·  ";color:var(--muted)}
+.skin-rugged .meta li:first-child::before{content:""}
+.skin-rugged .price b{font-weight:500;font-size:1.9rem}
+.skin-rugged details.more summary{font-weight:400;color:var(--ink);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+.skin-rugged .tour-actions .btn{padding:1em .6em;font-size:.72rem}
+
+/* gallery: even grid, small gaps */
+.skin-rugged .gallery{gap:6px;margin-top:3rem}
+.skin-rugged .gallery button{border-radius:0}
+.skin-rugged .gallery img{aspect-ratio:4/5}
+.skin-rugged .gallery button:hover img{transform:none;opacity:.9}
+
+/* reviews: plain serif quotes */
+.skin-rugged .rating-summary{border-radius:0;box-shadow:none;background:none;border:1px solid var(--line);font-size:.85rem}
+.skin-rugged .stars{color:var(--ink);letter-spacing:4px;font-size:.8rem}
+.skin-rugged .reviews{gap:56px;margin-top:3.5rem}
+.skin-rugged .review{background:none;border:0;border-radius:0;padding:0;text-align:left}
+.skin-rugged .review blockquote{font-family:var(--font-head);font-size:1.4rem;line-height:1.45;font-weight:500}
+.skin-rugged .review figcaption{font-weight:400;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase}
+
+/* faq, contact, cta, footer */
+.skin-rugged .faq summary{font-family:var(--font-head);font-size:1.35rem;font-weight:500}
+.skin-rugged .faq summary::after{color:var(--muted);font-weight:300}
+.skin-rugged .contact-card,.skin-rugged .map{border-radius:0;box-shadow:none;border:1px solid var(--line)}
+.skin-rugged .contact-list svg{stroke:var(--muted);stroke-width:1.5}
+.skin-rugged .contact-list a{font-weight:400}
+.skin-rugged .form label{font-weight:400;letter-spacing:.06em}
+.skin-rugged .form input,.skin-rugged .form select,.skin-rugged .form textarea{border-radius:0;background:transparent}
+.skin-rugged .cta-band{background:var(--primary);padding:140px 0}
+.skin-rugged .cta-band h2{font-size:clamp(2.2rem,5vw,3.6rem)}
+.skin-rugged .cta-band .btn-primary{background:var(--bg);color:var(--ink)}
+.skin-rugged footer{background:var(--primary-dark)}
+.skin-rugged .social a{border-radius:0;background:none;border:1px solid rgba(255,255,255,.25)}
+.skin-rugged .wa-float{box-shadow:0 4px 14px rgba(0,0,0,.15)}
+
+@media(max-width:700px){
+  .skin-rugged section{padding:80px 0}
+  .skin-rugged .hero{padding-top:120px}
+  .skin-rugged .hero::after{height:52vh;margin-top:56px}
+  .skin-rugged .hero-actions{flex-direction:column;align-items:stretch;width:100%;max-width:340px}
+  .skin-rugged .stat b{font-size:1.7rem}
+  .skin-rugged .tours{gap:64px}
+}
+.skin-rugged .btn-wa{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.skin-rugged .btn-wa:hover{background:var(--ink);color:var(--bg)}

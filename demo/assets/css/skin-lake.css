@@ -1,0 +1,103 @@
+/* Skin: LAKE (guesthouse, Bokonbaevo) — light and homely. Literata + Golos Text, lake blue and apricot,
+   split hero with the photo on the left and the text on a soft tinted panel. */
+@import url("https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500&family=Golos+Text:wght@400;500;600&display=swap");
+
+html.skin-lake{--font-head:"Literata",Georgia,serif;--font-body:"Golos Text",system-ui,sans-serif;--radius:6px;--shadow:none;--line:#dfe4e6;--muted:#5c6a73;--maxw:1180px}
+.skin-lake body{font-size:16.5px;line-height:1.72}
+.skin-lake h1,.skin-lake h2,.skin-lake h3{font-weight:400;line-height:1.15;letter-spacing:-.01em}
+.skin-lake h2{font-size:clamp(1.9rem,3.8vw,2.7rem)}
+.skin-lake h3{font-size:1.35rem}
+.skin-lake section{padding:104px 0}
+.skin-lake section.alt{background:var(--soft)}
+.skin-lake .eyebrow{font-weight:500;font-size:.8rem;letter-spacing:.04em;text-transform:none;color:var(--accent);margin-bottom:.8rem}
+.skin-lake .center{text-align:left}
+.skin-lake .center .lead{margin-left:0}
+
+/* buttons: softly rounded */
+.skin-lake .btn{border-radius:6px;font-weight:500;font-size:.94rem;padding:.95em 1.5em;border-width:1px}
+.skin-lake .btn:hover{transform:none}
+.skin-lake .btn-primary{background:var(--primary);color:#fff}
+.skin-lake .btn-primary:hover{background:var(--primary-dark)}
+.skin-lake .btn-dark{background:var(--primary)}
+.skin-lake .btn-outline{color:var(--ink);border-color:var(--line);background:var(--bg)}
+.skin-lake .btn-outline:hover{border-color:var(--ink)}
+.skin-lake .btn-wa{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.skin-lake .btn-wa:hover{border-color:var(--ink)}
+
+/* header */
+.skin-lake .site-header,.skin-lake .site-header.solid{background:var(--bg);box-shadow:none;border-bottom:1px solid var(--line)}
+.skin-lake .brand,.skin-lake .nav-links a,.skin-lake .menu-btn{color:var(--ink)}
+.skin-lake .brand{font-weight:500;font-size:1.35rem}
+.skin-lake .nav-links a{font-weight:500;font-size:.92rem}
+.skin-lake .nav-links a:hover{color:var(--primary)}
+
+/* hero: photo left, text right on the soft panel */
+.skin-lake .hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;min-height:min(90vh,820px);padding:64px 0 0;color:var(--ink);background-color:var(--soft);background-size:0 0}
+.skin-lake .hero::before{position:static;grid-column:1;grid-row:1;align-self:stretch;background:none;background-image:inherit;background-size:cover;background-position:center}
+.skin-lake .hero .wrap{grid-column:2;grid-row:1;max-width:none;margin:0;padding:64px max(16px,calc((100vw - var(--maxw))/2 + 16px)) 64px 64px}
+.skin-lake .hero .eyebrow{color:var(--accent)!important;opacity:1!important}
+.skin-lake .hero h1{font-size:clamp(2.3rem,4.2vw,3.7rem);text-shadow:none;margin-bottom:.5em}
+.skin-lake .hero p{font-size:1.08rem;color:var(--muted);max-width:480px;opacity:1}
+.skin-lake .hero-actions{margin-top:1.8rem}
+.skin-lake .badges{display:none}
+
+/* about */
+.skin-lake .about-grid img{aspect-ratio:4/3;border-radius:6px}
+.skin-lake .stats{gap:12px;margin-top:2rem}
+.skin-lake .stat{background:var(--soft);border-radius:6px;text-align:left;padding:16px 18px}
+.skin-lake .stat b{font-weight:400;color:var(--primary);font-size:1.9rem;white-space:nowrap}
+@media(min-width:860px){.skin-lake .about-grid{gap:80px}}
+
+/* features */
+.skin-lake .features{gap:40px 32px;margin-top:3rem}
+.skin-lake .feature{background:none;border:0;border-radius:0;padding:0}
+.skin-lake .feature .ico{background:var(--soft);color:var(--primary);border-radius:50%;width:52px;height:52px;margin-bottom:16px}
+.skin-lake section.alt .feature .ico{background:var(--bg)}
+.skin-lake .feature .ico svg{stroke-width:1.6}
+
+/* rooms: two wide cards per row */
+.skin-lake .tours{gap:48px 32px;margin-top:3rem}
+@media(min-width:700px){.skin-lake .tours{grid-template-columns:1fr 1fr!important}}
+.skin-lake .tour{background:none;box-shadow:none;border-radius:6px;overflow:visible}
+.skin-lake .tour-img img{aspect-ratio:3/2;border-radius:6px}
+.skin-lake .tag{background:var(--bg);color:var(--primary);border-radius:4px;font-weight:500;font-size:.78rem;top:14px;left:14px}
+.skin-lake .tour-body{padding:22px 0 0}
+.skin-lake .price b{font-weight:400;color:var(--primary)}
+.skin-lake details.more summary{font-weight:500;color:var(--primary)}
+
+/* gallery */
+.skin-lake .gallery{gap:10px;margin-top:2.5rem}
+.skin-lake .gallery button{border-radius:6px}
+.skin-lake .gallery img{aspect-ratio:4/3}
+.skin-lake .gallery button:hover img{transform:none;opacity:.9}
+@media(min-width:1040px){.skin-lake .gallery{grid-template-columns:repeat(3,1fr)}}
+
+/* reviews */
+.skin-lake .rating-summary{border-radius:6px;box-shadow:none;background:var(--soft)}
+.skin-lake .stars{color:var(--accent)}
+.skin-lake .reviews{gap:24px;margin-top:2.5rem}
+.skin-lake .review{background:var(--soft);border:0;border-radius:6px;padding:28px}
+.skin-lake .review blockquote{font-family:var(--font-head);font-size:1.12rem;line-height:1.55}
+.skin-lake .review figcaption{font-weight:500}
+
+/* faq, contact, cta, footer */
+.skin-lake .faq{margin-left:0}
+.skin-lake .faq summary{font-weight:500}
+.skin-lake .faq summary::after{color:var(--primary);font-weight:300}
+.skin-lake .contact-card,.skin-lake .map{border-radius:6px;box-shadow:none;border:1px solid var(--line)}
+.skin-lake .contact-list svg{stroke:var(--primary);stroke-width:1.6}
+.skin-lake .contact-list a{font-weight:500}
+.skin-lake .form input,.skin-lake .form select,.skin-lake .form textarea{border-radius:6px}
+.skin-lake .cta-band{background:var(--primary);text-align:left;padding:104px 0}
+.skin-lake .cta-band p{margin-left:0}
+.skin-lake .cta-band .btn-primary,.skin-lake .cta-band .btn-wa{background:#fff;color:#1d2830;border-color:#fff}
+.skin-lake footer{background:var(--primary-dark)}
+.skin-lake .social a{border-radius:50%}
+
+@media(max-width:860px){
+  .skin-lake section{padding:76px 0}
+  .skin-lake .hero{grid-template-columns:1fr;min-height:0}
+  .skin-lake .hero::before{grid-column:1;grid-row:1;height:58vw;min-height:240px}
+  .skin-lake .hero .wrap{grid-column:1;grid-row:2;padding:40px 16px 48px}
+  .skin-lake .stat b{font-size:1.5rem}
+}

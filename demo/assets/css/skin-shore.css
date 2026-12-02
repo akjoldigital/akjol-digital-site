@@ -1,0 +1,103 @@
+/* Skin: SHORE (lakeside cottages, Issyk-Kul) — airy resort. Tenor Sans + Manrope, sand and deep lake teal,
+   text on the left and a tall inset photo on the right; numbered features; tall cottage photos. */
+@import url("https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Manrope:wght@400;500;600&display=swap");
+
+html.skin-shore{--font-head:"Tenor Sans",Georgia,sans-serif;--font-body:"Manrope",system-ui,sans-serif;--radius:0;--shadow:none;--line:#dedbd2;--muted:#5d6a6c;--maxw:1180px}
+.skin-shore body{font-size:16px;line-height:1.75}
+.skin-shore h1,.skin-shore h2,.skin-shore h3{font-weight:400;line-height:1.15;letter-spacing:.005em}
+.skin-shore h2{font-size:clamp(1.9rem,3.8vw,2.75rem)}
+.skin-shore h3{font-size:1.35rem}
+.skin-shore section{padding:112px 0}
+.skin-shore section.alt{background:var(--soft)}
+.skin-shore .eyebrow{font-weight:600;font-size:.72rem;letter-spacing:.24em;color:var(--accent);margin-bottom:1.1rem}
+
+/* buttons: pill-shaped, quiet */
+.skin-shore .btn{border-radius:999px;font-weight:500;font-size:.9rem;letter-spacing:.02em;padding:.95em 1.7em;border-width:1px}
+.skin-shore .btn:hover{transform:none}
+.skin-shore .btn-primary{background:var(--primary);color:#fff}
+.skin-shore .btn-primary:hover{background:var(--primary-dark)}
+.skin-shore .btn-dark{background:var(--primary)}
+.skin-shore .btn-outline{color:var(--ink);border-color:var(--line);background:transparent}
+.skin-shore .btn-outline:hover{border-color:var(--ink)}
+.skin-shore .btn-wa{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.skin-shore .btn-wa:hover{border-color:var(--ink)}
+
+/* header */
+.skin-shore .site-header,.skin-shore .site-header.solid{background:var(--bg);box-shadow:none;border-bottom:1px solid var(--line)}
+.skin-shore .brand,.skin-shore .nav-links a,.skin-shore .menu-btn{color:var(--ink)}
+.skin-shore .brand{font-family:var(--font-head);font-weight:400;font-size:1.15rem;letter-spacing:.28em;text-transform:uppercase}
+.skin-shore .nav-links a{font-weight:500;font-size:.84rem}
+.skin-shore .nav-links a:hover{color:var(--accent)}
+.skin-shore .site-header .btn{padding:.7em 1.4em}
+
+/* hero: text left, tall inset photo right */
+.skin-shore .hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;gap:0 72px;min-height:0;max-width:var(--maxw);margin:0 auto;padding:140px 16px 104px;color:var(--ink);background-color:transparent;background-size:0 0}
+.skin-shore .hero::before{content:"";position:static;grid-column:2;grid-row:1;justify-self:end;height:min(72vh,640px);min-height:420px;aspect-ratio:4/5;background:none;background-image:inherit;background-size:cover;background-position:center}
+.skin-shore .hero .wrap{grid-column:1;grid-row:1;padding:0;max-width:560px}
+.skin-shore .hero .eyebrow{color:var(--accent)!important;opacity:1!important}
+.skin-shore .hero h1{font-size:clamp(2.2rem,3.8vw,3.4rem);text-shadow:none;margin-bottom:.5em}
+.skin-shore .hero p{font-size:1.08rem;color:var(--muted);max-width:470px;opacity:1}
+.skin-shore .hero-actions{margin-top:2rem}
+.skin-shore .badges{display:none}
+
+/* about: tall photo */
+.skin-shore .about-grid img{aspect-ratio:4/5}
+.skin-shore .stats{gap:0;margin-top:2.2rem;border-top:1px solid var(--line)}
+.skin-shore .stat{background:none;border-radius:0;text-align:left;padding:18px 0 0}
+.skin-shore .stat b{font-family:var(--font-head);font-weight:400;font-size:2rem;color:var(--primary);white-space:nowrap}
+.skin-shore .stat span{font-size:.8rem}
+@media(min-width:860px){.skin-shore .about-grid{gap:96px}}
+
+/* features: numbered, no icons */
+.skin-shore .features{gap:44px 36px;margin-top:3.5rem;counter-reset:f}
+.skin-shore .feature{background:none;border:0;border-radius:0;padding:24px 0 0;border-top:1px solid var(--line)}
+.skin-shore .feature::before{counter-increment:f;content:counter(f,decimal-leading-zero);display:block;font-family:var(--font-head);font-size:.95rem;letter-spacing:.1em;color:var(--accent);margin-bottom:16px}
+.skin-shore .feature .ico{display:none}
+.skin-shore .feature h3{font-size:1.3rem}
+
+/* cottages: tall photos, text left below */
+.skin-shore .tours{gap:64px 36px;margin-top:3.5rem}
+.skin-shore .tour{background:none;box-shadow:none;border-radius:0;overflow:visible}
+.skin-shore .tour-img img{aspect-ratio:4/5}
+.skin-shore .tag{background:var(--bg);color:var(--ink);border-radius:999px;font-weight:500;font-size:.72rem;letter-spacing:.06em;top:16px;left:16px;padding:.45em 1.1em}
+.skin-shore .tour-body{padding:26px 0 0}
+.skin-shore .meta li::before{color:var(--accent)}
+.skin-shore .price b{font-family:var(--font-head);font-weight:400;color:var(--primary)}
+.skin-shore details.more summary{font-weight:600;color:var(--ink)}
+
+/* gallery */
+.skin-shore .gallery{gap:10px;margin-top:3rem}
+.skin-shore .gallery button{border-radius:0}
+.skin-shore .gallery img{aspect-ratio:4/3}
+.skin-shore .gallery button:hover img{transform:none;opacity:.9}
+@media(min-width:1040px){.skin-shore .gallery{grid-template-columns:repeat(3,1fr)}}
+
+/* reviews */
+.skin-shore .rating-summary{border-radius:999px;box-shadow:none;background:none;border:1px solid var(--line)}
+.skin-shore .stars{color:var(--accent)}
+.skin-shore .reviews{gap:48px;margin-top:3rem}
+.skin-shore .review{background:none;border:0;border-left:1px solid var(--accent);border-radius:0;padding:0 0 0 24px}
+.skin-shore .review blockquote{font-family:var(--font-head);font-size:1.15rem;line-height:1.6}
+.skin-shore .review figcaption{font-weight:600}
+
+/* faq, contact, cta, footer */
+.skin-shore .faq summary{font-family:var(--font-head);font-weight:400;font-size:1.15rem}
+.skin-shore .faq summary::after{color:var(--accent);font-weight:300}
+.skin-shore .contact-card,.skin-shore .map{border-radius:0;box-shadow:none;border:1px solid var(--line)}
+.skin-shore .contact-list svg{stroke:var(--accent);stroke-width:1.5}
+.skin-shore .contact-list a{font-weight:600}
+.skin-shore .form input,.skin-shore .form select,.skin-shore .form textarea{border-radius:0}
+.skin-shore .cta-band{background:var(--primary);padding:120px 0}
+.skin-shore .cta-band h2{font-size:clamp(2.1rem,4.6vw,3.2rem)}
+.skin-shore .cta-band .btn-primary,.skin-shore .cta-band .btn-wa{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.skin-shore footer{background:var(--primary-dark)}
+.skin-shore .social a{border-radius:999px}
+
+@media(max-width:860px){
+  .skin-shore section{padding:80px 0}
+  .skin-shore .hero{grid-template-columns:1fr;gap:48px;padding:112px 16px 72px}
+  .skin-shore .hero::before{grid-column:1;grid-row:2;justify-self:stretch;width:100%;height:auto;min-height:0;aspect-ratio:4/5}
+  .skin-shore .hero .wrap{max-width:none}
+  .skin-shore .stat b{font-size:1.6rem}
+}
+html[data-theme="dark"].skin-shore .stat b,html[data-theme="dark"].skin-shore .price b{color:var(--accent)}
