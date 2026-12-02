@@ -107,6 +107,20 @@
       .then(function () { btn.disabled = false; btn.textContent = t("fSend"); });
   });
 
+  // Видео «Как мы работаем»: русская версия для ru/ky, английская для en
+  var vm = $("#vmodal"), vp = $("#vplayer");
+  function closeVideo() { vp.pause(); vm.hidden = true; document.body.style.overflow = ""; $("#videoBtn").focus(); }
+  $("#videoBtn").addEventListener("click", function () {
+    var src = "assets/video/how-it-works-" + (lang === "en" ? "en" : "ru") + ".mp4";
+    if (vp.getAttribute("src") !== src) vp.src = src;
+    vm.hidden = false; document.body.style.overflow = "hidden";
+    vp.play().catch(function () {});
+    $("#vclose").focus();
+  });
+  $("#vclose").addEventListener("click", closeVideo);
+  vm.addEventListener("click", function (e) { if (e.target === vm) closeVideo(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !vm.hidden) closeVideo(); });
+
   // Язык
   $("#langSel").addEventListener("change", function () {
     lang = LANGS.indexOf(this.value) > -1 ? this.value : "ru";
