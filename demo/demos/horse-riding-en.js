@@ -36,7 +36,7 @@ window.SITE = {
   seo: {
     title: "Wild Mane Horse Treks | Horse riding tours in the mountains",
     description: "Small-group horse riding treks from 1 to 7 days: alpine lakes, nomad yurts and local guides. Book directly with the local operator.",
-    shareImage: "assets/img/horse-06.jpg",   // picture shown when the link is shared
+    shareImage: "assets/img/horse-hero.jpg",   // picture shown when the link is shared
     favicon: ""
   },
 
@@ -44,7 +44,7 @@ window.SITE = {
     eyebrow: "Locally owned · Since 2012",
     title: "Ride wild valleys to alpine lakes",
     subtitle: "Small-group horse treks with local horsemen, nights in nomad yurts and fresh mountain food. Beginners welcome.",
-    image: "assets/img/horse-06.jpg",
+    image: "assets/img/horse-hero.jpg",
     badges: ["Well-trained, calm horses", "Groups of max 8", "Helmets included", "Free cancellation 30 days"]
   },
 
@@ -55,7 +55,7 @@ window.SITE = {
       "We are a small family business from the mountains. Our horses are born and raised here, and our guides grew up in the saddle.",
       "Every trek is planned around the horses' welfare and your comfort: steady pace, good food and safe, sure-footed horses."
     ],
-    image: "assets/img/horse-04.jpg",
+    image: "assets/img/horse-climb.jpg",
     stats: [
       { value: "12+", label: "years riding" },
       { value: "40", label: "horses" },
@@ -87,7 +87,7 @@ window.SITE = {
     {
       name: "Half-Day Valley Ride",
       tag: "Best for beginners",
-      image: "assets/img/horse-08.jpg",
+      image: "assets/img/horse-stream.jpg",
       duration: "4 hours",
       difficulty: "Beginner",
       groupSize: "1-8 riders",
@@ -100,7 +100,7 @@ window.SITE = {
     {
       name: "3-Day Lake Trek",
       tag: "Most popular",
-      image: "assets/img/horse-05b.jpg",
+      image: "assets/img/horse-pov-lake.jpg",
       duration: "3 days / 2 nights",
       difficulty: "Beginner-friendly",
       groupSize: "2-8 riders",
@@ -119,7 +119,7 @@ window.SITE = {
     {
       name: "7-Day Nomad Expedition",
       tag: "Experienced riders",
-      image: "assets/img/horse-07.jpg",
+      image: "assets/img/horse-lone-valley.jpg",
       duration: "7 days / 6 nights",
       difficulty: "Experienced",
       groupSize: "4-8 riders",
@@ -142,14 +142,14 @@ window.SITE = {
 
   galleryTitle: "Life on the trail",
   gallery: [
-    { src: "assets/img/horse-canyon.jpg", alt: "River valley from above" },
-    { src: "assets/img/horse-06.jpg", alt: "View between the ears" },
-    { src: "assets/img/horse-08.jpg", alt: "Mare and foal by the stream" },
-    { src: "assets/img/horse-09.jpg", alt: "Autumn valley" },
-    { src: "assets/img/horse-rest.jpg", alt: "Resting on the autumn steppe" },
-    { src: "assets/img/horse-04.jpg", alt: "Yurt camp" },
-    { src: "assets/img/horse-valley.jpg", alt: "Valley under the range" },
-    { src: "assets/img/horse-05b.jpg", alt: "Rider above the valley" }
+    { src: "assets/img/horse-white-snow.jpg", alt: "Grey horse in spring snow" },
+    { src: "assets/img/horse-foal.jpg", alt: "Foal crossing a stream" },
+    { src: "assets/img/horse-grazing.jpg", alt: "Saddled horse at rest" },
+    { src: "assets/img/horse-sonkul-dusk.jpg", alt: "Evening at Son-Kul" },
+    { src: "assets/img/horse-snow.jpg", alt: "Rider under a snowy peak" },
+    { src: "assets/img/horse-05b.jpg", alt: "Rider above the valley" },
+    { src: "assets/img/horse-chestnut.jpg", alt: "One of our chestnuts" },
+    { src: "assets/img/horse-alakul.jpg", alt: "Ala-Kul lake" }
   ],
 
   reviews: {
