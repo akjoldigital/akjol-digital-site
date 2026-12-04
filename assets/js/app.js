@@ -111,7 +111,7 @@
   // Беззвучный повтор в hero вместо фото: вертикальный на широких экранах, горизонтальный на телефоне
   var hv = $("#heroVid"), narrow = window.matchMedia("(max-width: 860px)");
   function heroSrc() {
-    var s = "assets/video/hero-loop-" + (narrow.matches ? "h" : "v") + ".mp4";
+    var s = "assets/video/hero-loop-h.mp4";
     if (hv.getAttribute("src") !== s) { hv.src = s; hv.play().catch(function () {}); }
   }
   if (hv) {
@@ -121,8 +121,7 @@
   var vm = $("#vmodal"), vp = $("#vplayer");
   function closeVideo() { vp.pause(); if (hv && !hv.hasAttribute("data-still")) hv.play().catch(function () {}); vm.hidden = true; document.body.style.overflow = ""; $("#videoBtn").focus(); }
   $("#videoBtn").addEventListener("click", function () {
-    var tall = window.innerHeight > window.innerWidth;
-    var src = "assets/video/how-it-works-" + (lang === "en" ? "en" : (tall ? "ru-v" : "ru")) + ".mp4";
+    var src = "assets/video/how-it-works-" + (lang === "en" ? "en" : "ru") + ".mp4";
     if (hv) hv.pause();
     if (vp.getAttribute("src") !== src) vp.src = src;
     vm.hidden = false; document.body.style.overflow = "hidden";
