@@ -1,0 +1,4 @@
+# Cloudflare Pages headers (same as netlify.toml)
+# Videos: cache for a day (file names are reused when a video is replaced).
+/assets/video/*
+  Cache-Control: public, max-age=86400

@@ -6,6 +6,9 @@ window.AGENCY = {
   telegram: "akjoldigital",   // без @
   email: "uluk@akjoldigital.com",
   instagram: "akjol.digital", // без @
+  // Ключ Web3Forms (web3forms.com): заявки с формы приходят на почту.
+  // Ключ публичный, его можно хранить здесь. Пусто = форма открывает WhatsApp.
+  formKey: "",
   city: "Бишкек",
   cityEn: "Bishkek",
   cityKy: "Бишкек",

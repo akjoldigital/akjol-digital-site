@@ -88,8 +88,29 @@
     form.summary.value = text;
 
     var btn = form.querySelector("button[type=submit]"); btn.disabled = true; btn.textContent = t("sending");
-    fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: new URLSearchParams(new FormData(form)).toString() })
-      .then(function (r) { if (!r.ok) throw 0; })
+    // Заявка уходит на почту через Web3Forms; без ключа или при ошибке открывается WhatsApp
+    var send = A.formKey ? fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({
+        access_key: A.formKey,
+        subject: "Заявка с сайта " + A.brand + ": " + form.name.value,
+        from_name: A.brand,
+        botcheck: "",
+        name: form.name.value,
+        company: form.company.value,
+        contact: form.contact.value,
+        links: form.links.value,
+        tours: s.tours,
+        langs: s.langs,
+        wishes: form.wishes.value,
+        estimate: form.estimate.value,
+        message: text
+      })
+    }) : Promise.reject(0);
+    send
+      .then(function (r) { return r.json(); })
+      .then(function (d) { if (!d || !d.success) throw 0; })
       .then(function () {
         form.reset(); calc();
         msg.className = "form-msg ok";
