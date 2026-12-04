@@ -192,7 +192,7 @@ html[data-theme="dark"] body .tour-img img,html[data-theme="dark"] body .gallery
 
 /* Ak Jol: route maps (real terrain relief + contours, route and day stages) */
 .routes-sec{--water:#a9bfc8;--route:#b0442a;--map-bg:var(--soft)}
-html[data-theme="dark"] .routes-sec{--water:#2b3c44;--route:#e07b52}
+html[data-theme="dark"] .routes-sec{--water:#3d5560;--route:#e07b52}
 .rt-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;margin:2.2rem 0 1.6rem;border-bottom:1px solid var(--line)}
 .rt-tabs button{background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:.6em 0;font:inherit;font-size:.95rem;color:var(--muted);cursor:pointer}
 .rt-tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
@@ -216,6 +216,7 @@ html[data-theme="dark"] .rm-contours{opacity:.12}
 .rt-panel.hl .rm-route.on{opacity:1;stroke-width:3.6}
 .rm-pin,.rm-lbl{position:absolute;transform:translate(-50%,-50%);pointer-events:none}
 .rm-day{width:22px;height:22px;border-radius:50%;background:var(--route);color:#fff;font-size:11px;font-weight:700;line-height:22px;text-align:center;box-shadow:0 0 0 2px var(--map-bg);font-family:var(--font-body)}
+.rm-end.rm-start{background:var(--route)}
 .rm-end{width:12px;height:12px;border-radius:50%;background:var(--map-bg);border:3px solid var(--route)}
 .rm-pass i{display:block;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid var(--ink);margin:0 auto}
 .rm-pass em{position:absolute;left:50%;top:100%;transform:translateX(-50%);font-style:normal;font-size:11px;white-space:nowrap;color:var(--ink);margin-top:2px;text-shadow:0 0 3px var(--map-bg),0 0 3px var(--map-bg),0 0 2px var(--map-bg)}
@@ -243,7 +244,7 @@ html[data-theme="dark"] .rm-contours{opacity:.12}
 .rt-tot dt{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .rt-tot dd{margin:0;font-size:1.15rem;font-family:var(--font-head)}
 .rt-stages{list-style:none;margin:0 0 1.4rem;padding:0}
-.rt-stages li{display:grid;grid-template-columns:4.2em 1fr;column-gap:10px;padding:9px 8px;margin:0 -8px;border-radius:4px;font-size:.93rem;line-height:1.45;cursor:default}
+.rt-stages li{display:grid;grid-template-columns:4.2em 1fr;column-gap:10px;padding:9px 6px;margin:0;border-radius:4px;font-size:.93rem;line-height:1.45;cursor:default}
 .rt-stages li[data-leg]{cursor:pointer}
 .rt-stages li.on{background:var(--soft)}
 .rt-stages li+li{border-top:1px solid var(--line)}
@@ -263,6 +264,8 @@ html[data-theme="dark"] .rm-contours{opacity:.12}
   .rt-tabs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;gap:22px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
   .rt-tabs::-webkit-scrollbar{display:none}
   .rt-tabs button{white-space:nowrap;flex:none}
-  .rm-lbl.k-camp,.rm-lbl.k-village,.rm-lbl small{display:none}
+  .rm-lbl.k-village,.rm-lbl small{display:none}.rm-lbl{font-size:10.5px}
   .rt-tot dd{font-size:1rem}
 }
+
+.skin-bold .rt-tabs{justify-content:flex-start}

@@ -211,7 +211,7 @@
     }
 
     /* Ak Jol: route maps. A tour with route: { map: "<id>", stages: [...] } gets a map
-       (geometry in assets/js/routes.js, made from real terrain data) with day stages,
+       (geometry in assets/maps/<id>.js, made from real terrain data) with day stages,
        distances, climbs and an elevation profile. */
     var AR = window.AKROUTES || {};
     var routeTours = (S.tours || []).filter(function (t) { return t.route && AR[t.route.map]; });
@@ -238,13 +238,14 @@
         };
         var svg = '<svg class="rm-ov" viewBox="0 0 ' + G.w + " " + G.h + '" preserveAspectRatio="none" aria-hidden="true">' +
           (G.rivers || []).map(function (r) { return '<path class="rm-river r' + r[0] + '" d="' + r[1] + '"/>'; }).join("") +
-          (G.water ? '<path class="rm-water" d="' + G.water + '"/>' : "") +
           legs.map(function (L, k) { return '<path class="rm-halo" d="' + L.path + '"/>'; }).join("") +
+          (G.water ? '<path class="rm-water" d="' + G.water + '"/>' : "") +
           legs.map(function (L, k) { return '<path class="rm-route" data-leg="' + k + '" d="' + L.path + '"/>'; }).join("") +
           "</svg>";
         var pins = "";
         legs.forEach(function (L, k) {
-          pins += '<span class="rm-pin rm-day" data-leg="' + k + '" style="' + pct(L.start[0], L.start[1]) + '">' + L.day + "</span>";
+          pins += t.route.back ? '<span class="rm-pin rm-end rm-start" style="' + pct(L.start[0], L.start[1]) + '"></span>'
+            : '<span class="rm-pin rm-day" data-leg="' + k + '" style="' + pct(L.start[0], L.start[1]) + '">' + L.day + "</span>";
           if (k === legs.length - 1 && !t.route.loop) pins += '<span class="rm-pin rm-end" style="' + pct(L.end[0], L.end[1]) + '"></span>';
           var dist = function (a) { return Math.hypot(a[0] - L.hi[0], a[1] - L.hi[1]); };
           var nb = dist(L.start) < dist(L.end) ? L.start : L.end, pside = "";
