@@ -33,8 +33,8 @@ var L=(location.search.match(/[?&]lang=(ru|en|ky)/)||[])[1];try{L=L||localStorag
 
 <section class="hero">
   <button type="button" class="hero-media" id="videoBtn">
-    <img src="assets/img/hero.jpg" alt="Юрточный лагерь и лошади под снежными вершинами" class="hero-img">
-    <span class="play"><span class="play-ic" aria-hidden="true"></span><span><b data-i18n="videoBtn">Как мы работаем</b><small data-i18n="videoLen">Видео, 1 минута</small></span></span>
+    <video class="hero-img hero-vid" id="heroVid" muted loop playsinline autoplay preload="metadata" poster="assets/img/hero-video.jpg" aria-label="Как мы работаем: видео"></video>
+    <span class="play"><span class="play-ic" aria-hidden="true"></span><span><b data-i18n="videoBtn">Как мы работаем</b><small data-i18n="videoLen">Смотреть со звуком</small></span></span>
   </button>
   <div class="wrap hero-text">
     <h1 data-i18n="heroTitle">Сайты для туризма</h1>

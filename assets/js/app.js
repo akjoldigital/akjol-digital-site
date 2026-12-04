@@ -108,10 +108,22 @@
   });
 
   // Видео «Как мы работаем»: русская версия для ru/ky, английская для en
+  // Беззвучный повтор в hero вместо фото: вертикальный на широких экранах, горизонтальный на телефоне
+  var hv = $("#heroVid"), narrow = window.matchMedia("(max-width: 860px)");
+  function heroSrc() {
+    var s = "assets/video/hero-loop-" + (narrow.matches ? "h" : "v") + ".mp4";
+    if (hv.getAttribute("src") !== s) { hv.src = s; hv.play().catch(function () {}); }
+  }
+  if (hv) {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { hv.removeAttribute("autoplay"); hv.preload = "none"; }
+    else { heroSrc(); (narrow.addEventListener ? narrow.addEventListener("change", heroSrc) : narrow.addListener(heroSrc)); }
+  }
   var vm = $("#vmodal"), vp = $("#vplayer");
-  function closeVideo() { vp.pause(); vm.hidden = true; document.body.style.overflow = ""; $("#videoBtn").focus(); }
+  function closeVideo() { vp.pause(); if (hv && !hv.hasAttribute("data-still")) hv.play().catch(function () {}); vm.hidden = true; document.body.style.overflow = ""; $("#videoBtn").focus(); }
   $("#videoBtn").addEventListener("click", function () {
-    var src = "assets/video/how-it-works-" + (lang === "en" ? "en" : "ru") + ".mp4";
+    var tall = window.innerHeight > window.innerWidth;
+    var src = "assets/video/how-it-works-" + (lang === "en" ? "en" : (tall ? "ru-v" : "ru")) + ".mp4";
+    if (hv) hv.pause();
     if (vp.getAttribute("src") !== src) vp.src = src;
     vm.hidden = false; document.body.style.overflow = "hidden";
     vp.play().catch(function () {});
