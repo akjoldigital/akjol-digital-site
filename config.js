@@ -14,7 +14,8 @@ window.AGENCY = {
   price: 750,
   includes: [
     "Сайт на русском и английском",
-    "До 15 туров или номеров с описанием",
+    "Тексты пишем сами, по вашим программам и голосовым",
+    "До 15 туров или номеров с описанием (каждый следующий +$15)",
     "Домен на ваше имя, хостинг и HTTPS",
     "Заявки с сайта в WhatsApp и на почту",
     "Карточка в Google Картах",
@@ -24,45 +25,44 @@ window.AGENCY = {
   ],
   includesEn: [
     "Website in Russian and English",
-    "Up to 15 tours or rooms with descriptions",
+    "We write the texts for you, from your itineraries and voice messages",
+    "Up to 15 tours or rooms with descriptions (+$15 each after that)",
     "Domain in your name, hosting and HTTPS",
-    "Requests from the site to WhatsApp and email",
+    "Booking requests go straight to your WhatsApp and email",
     "Google Maps listing",
     "Two rounds of revisions before launch",
     "30 days of free fixes after launch",
-    "One update of texts and prices within 6 months"
+    "One free text and price update within 6 months"
   ],
   includesKy: [
     "Сайт орусча жана англисче",
-    "Сүрөттөмөсү менен 15ке чейин тур же бөлмө",
+    "Тексттерди сиздин программаларыңыз жана үн кабарларыңыз боюнча өзүбүз жазабыз",
+    "Сүрөттөмөсү менен 15ке чейин тур же бөлмө (андан ары ар бири +$15)",
     "Сиздин атыңыздагы домен, хостинг жана HTTPS",
     "Сайттан келген өтүнмөлөр WhatsApp'ка жана почтага",
-    "Google Картадагы баракча",
+    "Google Карталардагы баракча",
     "Ишке киргизүүгө чейин эки жолу оңдоо",
     "Ишке киргенден кийин 30 күн акысыз оңдоо",
     "6 айдын ичинде тексттерди жана бааларды бир жолу жаңыртуу"
   ],
-  afterNoteKy: "Андан кийин керек болгондо өзгөртөбүз, бир жолу $30–50. Ай сайын төлөм жок.",
-  afterNoteEn: "After that, changes as needed at $30–50 each. No monthly fee.",
-  afterNote: "Потом — правки по необходимости, $30–50 за раз. Абонентской платы нет.",
+  afterNoteKy: "Андан кийин керек болгондо өзгөртөбүз, ар бир өзгөртүү $30–⁠50. Ай сайын төлөм жок.",
+  afterNoteEn: "After that, changes as needed at $30–⁠50 each. No monthly fee.",
+  afterNote: "Потом — правки по необходимости, $30–⁠50 за раз. Абонентской платы нет.",
 
-  // Доплаты (используются в форме для расчёта)
+  // Доплаты: сейчас только третий язык (считается в форме по полю «Языки»)
   extras: [
-    { id: "lang",  name: "Третий язык", nameEn: "Third language", nameKy: "Үчүнчү тил", price: 100, perUnit: true },
-    { id: "logo",  name: "Логотип", nameEn: "Logo", nameKy: "Логотип", price: 150 },
-    { id: "copy",  name: "Напишем тексты за вас", nameEn: "We write the texts for you", nameKy: "Тексттерди биз жазып беребиз", price: 100 },
-    { id: "pay",   name: "Онлайн-оплата на сайте", nameEn: "Online payment on the site", nameKy: "Сайтта онлайн төлөм", price: 200 }
+    { id: "lang",  name: "Третий язык", nameEn: "Third language", nameKy: "Үчүнчү тил", price: 100, perUnit: true }
   ],
   includedTours: 15,
   extraTourPrice: 15,
   firstClientsDiscount: 30, // % для первых 5 клиентов (0 — выключить)
 
   demos: [
-    { title: "Конные туры", titleEn: "Horse riding", titleKy: "Атчан турлар", img: "assets/img/demo-horse.jpg", url: "demo/?demo=horse-riding" },
+    { title: "Конные туры", titleEn: "Horse-riding tours", titleKy: "Атчан турлар", img: "assets/img/demo-horse.jpg", url: "demo/?demo=horse-riding" },
     { title: "Треккинг", titleEn: "Trekking", titleKy: "Треккинг", img: "assets/img/demo-trek.jpg",  url: "demo/?demo=trekking" },
-    { title: "Культурные туры", titleEn: "Culture tours", titleKy: "Маданий турлар", img: "assets/img/demo-ethno.jpg", url: "demo/?demo=ethno-tours" },
+    { title: "Культурные туры", titleEn: "Cultural tours", titleKy: "Маданий турлар", img: "assets/img/demo-ethno.jpg", url: "demo/?demo=ethno-tours" },
     { title: "Юрточный лагерь в Таш-Рабате", titleEn: "Yurt camp in Tash Rabat", titleKy: "Таш-Рабаттагы боз үй лагери", img: "assets/img/demo-yurt.jpg", url: "demo/?demo=yurt-camp" },
-    { title: "Гостевой дом в Боконбаево", titleEn: "Guesthouse in Bokonbaevo", titleKy: "Боконбаеводогу конок үй", img: "assets/img/demo-guesthouse.jpg", url: "demo/?demo=guesthouse" },
+    { title: "Гостевой дом в Боконбаево", titleEn: "Guesthouse in Bokonbaevo", titleKy: "Бөкөнбаевдеги конок үй", img: "assets/img/demo-guesthouse.jpg", url: "demo/?demo=guesthouse" },
     { title: "Коттеджи на Иссык-Куле", titleEn: "Lakeside cottages on Issyk-Kul", titleKy: "Ысык-Көлдөгү коттедждер", img: "assets/img/demo-resort.jpg", url: "demo/?demo=resort" }
   ]
 };
