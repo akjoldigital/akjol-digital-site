@@ -86,12 +86,10 @@ window.SITE = {
   ],
   galleryTitle: "House, garden and around",
   gallery: [
-    { src: "assets/img/gh-village.jpg", alt: "A village house among poplars" },
     { src: "assets/img/gh-beach.jpg", alt: "South shore of Issyk-Kul" },
-    { src: "assets/img/gh-courtyard.jpg", alt: "Roses in the garden" },
     { src: "assets/img/gh-breakfast.jpg", alt: "Home-made breakfast" },
     { src: "assets/img/gh-shore.jpg", alt: "An empty beach in the morning" },
-    { src: "assets/img/ethno-bluehour.jpg", alt: "Yurt and horses at dusk" }
+    { src: "assets/img/gh-boorsok.jpg", alt: "Fresh boorsok for tea" }
   ],
   reviews: {
     title: "What guests say",

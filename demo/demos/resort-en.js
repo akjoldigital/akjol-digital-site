@@ -63,14 +63,14 @@ window.SITE = {
       excludes: ["Sauna ($25 per hour)", "Dinner"]
     },
     {
-      name: "Family cottage", image: "assets/img/sh-cottages.jpg",
+      name: "Family cottage", image: "assets/img/sh-family-cottage.jpg",
       duration: "per night", difficulty: "Breakfast included", groupSize: "up to 5 guests", price: 170, priceNote: "per cottage",
       summary: "Two bedrooms, a living room and a large terrace facing the sunset. Children under 6 stay free.",
       includes: ["Breakfast", "Baby cot on request", "Beach loungers and towels"],
       excludes: ["Sauna ($25 per hour)", "Dinner"]
     },
     {
-      name: "Sunset sailing", tag: "2 hours", image: "assets/img/sh-yacht.jpg",
+      name: "Sunset sailing", tag: "2 hours", image: "assets/img/sh-sunset.jpg",
       duration: "2 hours", difficulty: "For everyone", groupSize: "up to 8 guests", price: 35, priceNote: "per person",
       summary: "We leave our pier an hour before sunset. Tea, fruit and the mountains seen from the water.",
       includes: ["Skipper and life jackets", "Tea and fruit", "Blankets"],
@@ -79,12 +79,10 @@ window.SITE = {
   ],
   galleryTitle: "Shore, cottages and sunsets",
   gallery: [
-    { src: "assets/img/sh-loungers.jpg", alt: "Loungers on the beach" },
-    { src: "assets/img/sh-food.jpg", alt: "Grilled trout for dinner" },
     { src: "assets/img/sh-pier.jpg", alt: "The pier on a calm day" },
+    { src: "assets/img/sh-food.jpg", alt: "Grilled trout for dinner" },
     { src: "assets/img/sh-banya.jpg", alt: "The sauna on the shore" },
-    { src: "assets/img/sh-yacht.jpg", alt: "Sailing at sunset" },
-    { src: "assets/img/sh-room.jpg", alt: "A wooden bedroom" }
+    { src: "assets/img/sh-beach-yurts.jpg", alt: "Yurts on the Issyk-Kul shore" }
   ],
   reviews: {
     title: "What guests say",

@@ -83,9 +83,8 @@ window.SITE = {
     { src: "assets/img/ethno-kokboru2.jpg", alt: "Kok-boru at full gallop" },
     { src: "assets/img/ethno-dastarkhan.jpg", alt: "Dastarkhan in the yurt" },
     { src: "assets/img/ethno-bluehour.jpg", alt: "Yurt and horses at dusk" },
-    { src: "assets/img/ethno-yurtframe.jpg", alt: "Building a yurt" },
-    { src: "assets/img/ethno-kokboru.jpg", alt: "Kok-boru players" },
-    { src: "assets/img/ethno-07.jpg", alt: "Taigan hound" }
+    { src: "assets/img/trek-06.jpg", alt: "Yurt under first snow" },
+    { src: "assets/img/horse-sonkul-dusk.jpg", alt: "Evening at Son-Kul" }
   ],
   reviews: {
     title: "Guest reviews",

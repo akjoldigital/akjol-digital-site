@@ -83,9 +83,8 @@ window.SITE = {
     { src: "assets/img/ethno-kokboru2.jpg", alt: "Кок-бору на скаку" },
     { src: "assets/img/ethno-dastarkhan.jpg", alt: "Дастархан в юрте" },
     { src: "assets/img/ethno-bluehour.jpg", alt: "Юрта и лошади в сумерках" },
-    { src: "assets/img/ethno-yurtframe.jpg", alt: "Сборка юрты" },
-    { src: "assets/img/ethno-kokboru.jpg", alt: "Игроки кок-бору" },
-    { src: "assets/img/ethno-07.jpg", alt: "Тайган" }
+    { src: "assets/img/trek-06.jpg", alt: "Юрта под первым снегом" },
+    { src: "assets/img/horse-sonkul-dusk.jpg", alt: "Вечер на Сон-Куле" }
   ],
   reviews: {
     title: "Отзывы гостей",

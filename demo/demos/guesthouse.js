@@ -86,12 +86,10 @@ window.SITE = {
   ],
   galleryTitle: "Дом, сад и окрестности",
   gallery: [
-    { src: "assets/img/gh-village.jpg", alt: "Сельский дом среди тополей" },
     { src: "assets/img/gh-beach.jpg", alt: "Южный берег Иссык-Куля" },
-    { src: "assets/img/gh-courtyard.jpg", alt: "Розы в саду" },
     { src: "assets/img/gh-breakfast.jpg", alt: "Домашний завтрак" },
     { src: "assets/img/gh-shore.jpg", alt: "Пустой пляж утром" },
-    { src: "assets/img/ethno-bluehour.jpg", alt: "Юрта и лошади в сумерках" }
+    { src: "assets/img/gh-boorsok.jpg", alt: "Свежие боорсоки к чаю" }
   ],
   reviews: {
     title: "Отзывы гостей",

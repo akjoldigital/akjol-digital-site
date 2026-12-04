@@ -89,7 +89,7 @@ window.SITE = {
     { src: "assets/img/tr-dinner.jpg", alt: "Plov for dinner" },
     { src: "assets/img/horse-04.jpg", alt: "Yurts and horses below the peaks" },
     { src: "assets/img/ethno-03.jpg", alt: "Yurt crown" },
-    { src: "assets/img/tr-chatyrkul.jpg", alt: "Chatyr-Kul lake under the ridge" }
+    { src: "assets/img/tr-lake-horse.jpg", alt: "A horse by the lake" }
   ],
   reviews: {
     title: "What guests say",

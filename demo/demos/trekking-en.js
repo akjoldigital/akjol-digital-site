@@ -107,13 +107,11 @@ window.SITE = {
   ],
   galleryTitle: "From the trail",
   gallery: [
-    { src: "assets/img/trek-skazka.jpg", alt: "Hikers in Skazka canyon" },
-    { src: "assets/img/trek-ridge.jpg", alt: "On the trail above the glacier valley" },
-    { src: "assets/img/trek-06.jpg", alt: "Yurt under first snow" },
+    { src: "assets/img/trek-skazka.jpg", alt: "Skazka canyon" },
+    { src: "assets/img/horse-alakul.jpg", alt: "Ala-Kul lake" },
     { src: "assets/img/trek-sonkul.jpg", alt: "Calm morning on Son-Kul" },
     { src: "assets/img/trek-snow-climb.jpg", alt: "Climbing to the pass" },
     { src: "assets/img/trek-dusk-valley.jpg", alt: "Evening in the valley" },
-    { src: "assets/img/trek-02.jpg", alt: "Yurts by the waterfall" },
     { src: "assets/img/trek-10.jpg", alt: "Horse in a snowy forest" }
   ],
   reviews: {

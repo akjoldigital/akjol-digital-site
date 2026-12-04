@@ -89,7 +89,7 @@ window.SITE = {
     { src: "assets/img/tr-dinner.jpg", alt: "Плов на ужин" },
     { src: "assets/img/horse-04.jpg", alt: "Юрты и лошади у гор" },
     { src: "assets/img/ethno-03.jpg", alt: "Купол юрты" },
-    { src: "assets/img/tr-chatyrkul.jpg", alt: "Озеро Чатыр-Кёль под хребтом" }
+    { src: "assets/img/tr-lake-horse.jpg", alt: "Лошадь у озера" }
   ],
   reviews: {
     title: "Отзывы гостей",

@@ -85,13 +85,11 @@ window.SITE = {
   ],
   galleryTitle: "С тропы",
   gallery: [
-    { src: "assets/img/trek-skazka.jpg", alt: "Тропа в каньоне Сказка" },
-    { src: "assets/img/trek-ridge.jpg", alt: "Тропа над ледниковой долиной" },
-    { src: "assets/img/trek-06.jpg", alt: "Юрта под первым снегом" },
+    { src: "assets/img/trek-skazka.jpg", alt: "Каньон Сказка" },
+    { src: "assets/img/horse-alakul.jpg", alt: "Озеро Ала-Куль" },
     { src: "assets/img/trek-sonkul.jpg", alt: "Тихое утро на Сон-Куле" },
     { src: "assets/img/trek-snow-climb.jpg", alt: "Подъём на перевал" },
     { src: "assets/img/trek-dusk-valley.jpg", alt: "Вечер в долине" },
-    { src: "assets/img/trek-02.jpg", alt: "Юрты у водопада" },
     { src: "assets/img/trek-10.jpg", alt: "Лошадь в зимнем лесу" }
   ],
   reviews: {

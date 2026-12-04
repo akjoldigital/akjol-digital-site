@@ -187,3 +187,5 @@ html[data-theme="dark"]{color-scheme:dark}
 html[data-theme="dark"] body .form input,html[data-theme="dark"] body .form select,html[data-theme="dark"] body .form textarea{background:var(--soft);color:var(--ink);border-color:var(--line)}
 html[data-theme="dark"] body .map-placeholder{color:var(--muted)}
 html[data-theme="dark"] body .tour-img img,html[data-theme="dark"] body .gallery img,html[data-theme="dark"] body .about-grid img{filter:brightness(.92)}
+/* four-photo galleries: one row of four instead of 3 + 1 */
+@media(min-width:700px){body .gallery:has(>button:nth-child(4):last-child){grid-template-columns:repeat(4,1fr)}}

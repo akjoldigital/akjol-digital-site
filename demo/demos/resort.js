@@ -63,14 +63,14 @@ window.SITE = {
       excludes: ["Баня ($25 в час)", "Ужин"]
     },
     {
-      name: "Семейный коттедж", image: "assets/img/sh-cottages.jpg",
+      name: "Семейный коттедж", image: "assets/img/sh-family-cottage.jpg",
       duration: "за ночь", difficulty: "Завтрак включён", groupSize: "до 5 гостей", price: 170, priceNote: "за коттедж",
       summary: "Две спальни, гостиная и большая терраса с видом на закат. Детям до 6 лет — бесплатно.",
       includes: ["Завтрак", "Детская кроватка по запросу", "Лежаки и полотенца на пляже"],
       excludes: ["Баня ($25 в час)", "Ужин"]
     },
     {
-      name: "Закат на яхте", tag: "2 часа", image: "assets/img/sh-yacht.jpg",
+      name: "Закат на яхте", tag: "2 часа", image: "assets/img/sh-sunset.jpg",
       duration: "2 часа", difficulty: "Для всех", groupSize: "до 8 гостей", price: 35, priceNote: "за человека",
       summary: "Выходим от нашего причала за час до заката. Чай, фрукты и вид на горы с воды.",
       includes: ["Капитан и спасжилеты", "Чай и фрукты", "Пледы"],
@@ -79,12 +79,10 @@ window.SITE = {
   ],
   galleryTitle: "Берег, коттеджи и закаты",
   gallery: [
-    { src: "assets/img/sh-loungers.jpg", alt: "Лежаки на пляже" },
-    { src: "assets/img/sh-food.jpg", alt: "Форель на ужин" },
     { src: "assets/img/sh-pier.jpg", alt: "Пирс в тихий день" },
+    { src: "assets/img/sh-food.jpg", alt: "Форель на ужин" },
     { src: "assets/img/sh-banya.jpg", alt: "Баня на берегу" },
-    { src: "assets/img/sh-yacht.jpg", alt: "Парус на закате" },
-    { src: "assets/img/sh-room.jpg", alt: "Деревянная спальня" }
+    { src: "assets/img/sh-beach-yurts.jpg", alt: "Юрты на берегу Иссык-Куля" }
   ],
   reviews: {
     title: "Отзывы гостей",
