@@ -16,11 +16,25 @@
   if (demo && /^[a-z0-9-]+$/.test(demo)) {
     var s = document.createElement("script");
     s.src = "demos/" + demo + ".js";
-    s.onload = start;
-    s.onerror = start;
+    s.onload = boot;
+    s.onerror = boot;
     document.head.appendChild(s);
   } else {
-    start();
+    boot();
+  }
+
+  /* Ak Jol: load the route-map geometry (assets/maps/<id>.js) that this site's tours use, then build the page */
+  function boot() {
+    var ids = ((window.SITE && window.SITE.tours) || []).map(function (t) { return t.route && t.route.map; })
+      .filter(function (id, i, a) { return id && /^[a-z0-9-]+$/.test(id) && a.indexOf(id) === i; });
+    var left = ids.length;
+    if (!left) return start();
+    ids.forEach(function (id) {
+      var m = document.createElement("script");
+      m.src = "assets/maps/" + id + ".js";
+      m.onload = m.onerror = function () { if (--left === 0) start(); };
+      document.head.appendChild(m);
+    });
   }
 
   /* ---------- helpers ---------- */
@@ -196,6 +210,95 @@
         "</div></section>");
     }
 
+    /* Ak Jol: route maps. A tour with route: { map: "<id>", stages: [...] } gets a map
+       (geometry in assets/js/routes.js, made from real terrain data) with day stages,
+       distances, climbs and an elevation profile. */
+    var AR = window.AKROUTES || {};
+    var routeTours = (S.tours || []).filter(function (t) { return t.route && AR[t.route.map]; });
+    if (routeTours.length) {
+      addNav("routes", lbl("navRoutes", "Routes"));
+      var RI = S.routesIntro || {};
+      var lang = S.language === "ru" ? "ru" : "en";
+      var num = function (n) { return Number(n).toLocaleString(lang === "ru" ? "ru-RU" : "en-US"); };
+      var km = lbl("km", "km"), mU = lbl("m", "m");
+      var tabs = routeTours.length > 1 ? '<div class="rt-tabs" role="tablist">' + routeTours.map(function (t, i) {
+        return '<button type="button" role="tab" data-rt="' + i + '" aria-selected="' + (i === 0) + '">' + esc(t.route.tab || t.name) + "</button>";
+      }).join("") + "</div>" : "";
+      var panels = routeTours.map(function (t, i) {
+        var G = AR[t.route.map], st = t.route.stages || t.itinerary || [], pace = t.route.pace || "walk", rl = t.route.rowLabels || [];
+        var legs = G.legs, totKm = 0, totUp = 0, hi = 0;
+        // back: true = out and back the same way (one drawn leg, a second row for the return)
+        var rowsL = t.route.back ? [legs[0], { day: 2, km: legs[0].km, up: legs[0].down, down: legs[0].up, maxEle: legs[0].maxEle, leg: 0 }] : legs;
+        rowsL.forEach(function (L) { totKm += L.km; totUp += L.up; if (L.maxEle > hi) hi = L.maxEle; });
+        var pct = function (x, y) { return "left:" + (x / G.w * 100).toFixed(2) + "%;top:" + (y / G.h * 100).toFixed(2) + "%"; };
+        var hours = function (L) { // Naismith-style estimate: walking 4 km/h + 1 h per 600 m up; riding 6 km/h + 1 h per 900 m
+          var h = pace === "ride" ? L.km / 6 + L.up / 900 : L.km / 4 + L.up / 600;
+          var lo = Math.max(1, Math.round(h)), hiH = lo + 1;
+          return lo + "–" + hiH + " " + lbl("hours", "h");
+        };
+        var svg = '<svg class="rm-ov" viewBox="0 0 ' + G.w + " " + G.h + '" preserveAspectRatio="none" aria-hidden="true">' +
+          (G.rivers || []).map(function (r) { return '<path class="rm-river r' + r[0] + '" d="' + r[1] + '"/>'; }).join("") +
+          (G.water ? '<path class="rm-water" d="' + G.water + '"/>' : "") +
+          legs.map(function (L, k) { return '<path class="rm-halo" d="' + L.path + '"/>'; }).join("") +
+          legs.map(function (L, k) { return '<path class="rm-route" data-leg="' + k + '" d="' + L.path + '"/>'; }).join("") +
+          "</svg>";
+        var pins = "";
+        legs.forEach(function (L, k) {
+          pins += '<span class="rm-pin rm-day" data-leg="' + k + '" style="' + pct(L.start[0], L.start[1]) + '">' + L.day + "</span>";
+          if (k === legs.length - 1 && !t.route.loop) pins += '<span class="rm-pin rm-end" style="' + pct(L.end[0], L.end[1]) + '"></span>';
+          var dist = function (a) { return Math.hypot(a[0] - L.hi[0], a[1] - L.hi[1]); };
+          var nb = dist(L.start) < dist(L.end) ? L.start : L.end, pside = "";
+          if (dist(nb) < G.w * 0.09) pside = nb[0] < L.hi[0] ? " pr" : " pl"; // keep the height clear of a nearby day marker
+          if (L.maxEle - Math.max(L.eleStart, L.eleEnd) > 150 && dist(nb) > G.w * 0.025) pins += '<span class="rm-pin rm-pass' + pside + '" data-leg="' + k + '" style="' + pct(L.hi[0], L.hi[1]) + '"><i></i><em>' + num(L.maxEle) + " " + mU + "</em></span>";
+        });
+        (G.labels || []).forEach(function (lb) {
+          var txt = lb[lang] || lb.en;
+          if (!txt) return;
+          var side = lb.side; // keep labels inside the map near its edges
+          if (side === "r" && lb.x / G.w > 0.74) side = "l"; else if (side === "l" && lb.x / G.w < 0.26) side = "r";
+          if (side === "t" && lb.y / G.h < 0.08) side = "b"; else if (side === "b" && lb.y / G.h > 0.92) side = "t";
+          pins += '<span class="rm-lbl k-' + esc(lb.kind || "place") + (side ? " s-" + esc(side) : "") + '" style="' + pct(lb.x, lb.y) + '">' + esc(txt) +
+            (lb.ele ? "<small>" + num(lb.ele) + " " + mU + "</small>" : "") + "</span>";
+        });
+        var scale = G.scale ? '<div class="rm-scale"><i style="width:' + (G.scale.px / G.w * 100).toFixed(2) + '%"></i><span>' + G.scale.km + " " + km + "</span></div>" : "";
+        var map = '<figure class="rm"><div class="rm-canvas" style="aspect-ratio:' + G.w + "/" + G.h + '">' +
+          '<img class="rm-relief" src="' + esc(G.base) + '-relief.jpg" alt="" loading="lazy" width="' + G.w + '" height="' + G.h + '">' +
+          '<div class="rm-contours" style="-webkit-mask-image:url(' + esc(G.base) + "-contours.svg);mask-image:url(" + esc(G.base) + '-contours.svg)"></div>' +
+          svg + pins + '<span class="rm-north" aria-hidden="true">N</span>' + scale + "</div>" +
+          '<figcaption>' + esc(lbl("routeNote", "Approximate route on real terrain. The exact path depends on weather and the group.")) + ' <span class="rm-credit">' + esc(lbl("routeCredit", "Terrain: SRTM, AWS Terrain Tiles.")) + "</span></figcaption></figure>";
+        // stage list: one row per day; days without a leg (arrival, rest) show text only
+        var maxDay = Math.max(st.length, rowsL[rowsL.length - 1].day);
+        var rows = "";
+        for (var d = 1; d <= maxDay; d++) {
+          var k = -1; rowsL.forEach(function (L, j) { if (L.day === d) k = j; });
+          var L = rowsL[k], legIdx = L && L.leg != null ? L.leg : k;
+          rows += "<li" + (k >= 0 ? ' data-leg="' + legIdx + '" tabindex="0"' : ' class="rest"') + '><span class="st-day">' + esc(rl[d - 1] || lbl("day", "Day") + " " + d) + "</span>" +
+            '<span class="st-text">' + esc(st[d - 1] || "") + "</span>" +
+            (L ? '<span class="st-num">' + String(L.km).replace(".", lang === "ru" ? "," : ".") + " " + km + " · ↑ " + num(L.up) + " " + mU + " · ↓ " + num(L.down) + " " + mU + " · " + hours(L) + "</span>" : "") + "</li>";
+        }
+        // elevation profile
+        var P = [].concat.apply([], G.profile), pk = P[P.length - 1][0], eMin = Infinity, eMax = 0;
+        P.forEach(function (p) { eMin = Math.min(eMin, p[1]); eMax = Math.max(eMax, p[1]); });
+        var lo = Math.floor(eMin / 500) * 500, top = Math.ceil(eMax / 500) * 500;
+        var px = function (p) { return (p[0] / pk * 600).toFixed(1) + "," + (100 - (p[1] - lo) / (top - lo) * 92).toFixed(1); };
+        var line = P.map(px).join(" ");
+        var seps = G.profile.slice(1).map(function (seg) { var x = (seg[0][0] / pk * 600).toFixed(1); return '<line x1="' + x + '" x2="' + x + '" y1="0" y2="100"/>'; }).join("");
+        var prof = '<div class="rt-prof"><svg viewBox="0 0 600 100" preserveAspectRatio="none" aria-hidden="true">' + seps +
+          '<polygon points="0,100 ' + line + ' 600,100"/><polyline points="' + line + '"/></svg>' +
+          '<span class="pf-top">' + num(top) + " " + mU + '</span><span class="pf-lo">' + num(lo) + " " + mU + "</span></div>";
+        var totals = '<dl class="rt-tot"><div><dt>' + esc(lbl("distance", "Distance")) + "</dt><dd>" + Math.round(totKm) + " " + km + "</dd></div>" +
+          "<div><dt>" + esc(lbl("ascent", "Total climb")) + "</dt><dd>" + num(Math.round(totUp / 50) * 50) + " " + mU + "</dd></div>" +
+          "<div><dt>" + esc(lbl("highPoint", "Highest point")) + "</dt><dd>" + num(hi) + " " + mU + "</dd></div></dl>";
+        return '<div class="rt-panel" data-rt="' + i + '"' + (i ? " hidden" : "") + ">" + map +
+          '<div class="rt-info"><h3>' + esc(t.name) + "</h3>" + (t.duration ? '<p class="rt-dur">' + esc(t.duration) + "</p>" : "") + totals +
+          '<ol class="rt-stages' + (rl.length ? " wide" : "") + '">' + rows + "</ol>" + prof + "</div></div>";
+      }).join("");
+      sections.push(
+        '<section id="routes" class="routes-sec"><div class="wrap"><div class="center">' +
+        '<span class="eyebrow">' + esc(RI.eyebrow || lbl("navRoutes", "Routes")) + "</span><h2>" + esc(RI.title || "Route maps") + "</h2>" +
+        (RI.text ? '<p class="lead">' + esc(RI.text) + "</p>" : "") + "</div>" + tabs + panels + "</div></section>");
+    }
+
     function tourCard(t) {
       var msg = fill(lbl("tourWhatsappMessage", "Hello {business}! I'm interested in the \"{tour}\" tour. Is it available on my dates?"), { business: B.name, tour: t.name });
       var meta = [t.duration, t.difficulty, t.groupSize].filter(Boolean).map(function (m) { return "<li>" + esc(m) + "</li>"; }).join("");
@@ -213,7 +316,8 @@
         (t.tag ? '<span class="tag">' + esc(t.tag) + "</span>" : "") + "</div>" +
         '<div class="tour-body"><h3>' + esc(t.name) + "</h3>" +
         (meta ? '<ul class="meta">' + meta + "</ul>" : "") +
-        (t.summary ? "<p>" + esc(t.summary) + "</p>" : "") + more +
+        (t.summary ? "<p>" + esc(t.summary) + "</p>" : "") +
+        (t.route && (window.AKROUTES || {})[t.route.map] ? '<a class="rt-link" href="#routes" data-rt-tour="' + esc(t.name) + '">' + esc(lbl("seeRoute", "Route map")) + " →</a>" : "") + more +
         '<div class="price">' + (t.price !== undefined && t.price !== "" ? (typeof t.price === "number" ? '<span>' + esc(lbl("from", "from")) + "</span>" : "") + "<b>" + money(t.price, cur) + "</b>" : "") +
         (t.priceNote ? "<span>" + esc(t.priceNote) + "</span>" : "") + "</div>" +
         '<div class="tour-actions"><a class="btn btn-wa" target="_blank" rel="noopener" href="' + esc(waLink(wa, msg)) + '">' + WA_SVG + esc(lbl("bookWhatsapp", "WhatsApp")) + "</a>" +
@@ -394,6 +498,34 @@
 
     /* enquiry form -> WhatsApp or email (no server needed) */
     var form = document.getElementById("enquiry");
+    /* route maps: tabs, card links, highlight a day's leg */
+    var rsec = document.getElementById("routes");
+    if (rsec) {
+      var showRt = function (i) {
+        rsec.querySelectorAll(".rt-panel").forEach(function (p) { p.hidden = p.getAttribute("data-rt") !== String(i); });
+        rsec.querySelectorAll(".rt-tabs button").forEach(function (b) { b.setAttribute("aria-selected", b.getAttribute("data-rt") === String(i)); });
+      };
+      rsec.querySelectorAll(".rt-tabs button").forEach(function (b) { b.addEventListener("click", function () { showRt(b.getAttribute("data-rt")); }); });
+      var names = (S.tours || []).filter(function (t) { return t.route && (window.AKROUTES || {})[t.route.map]; }).map(function (t) { return t.name; });
+      document.querySelectorAll("[data-rt-tour]").forEach(function (a) {
+        a.addEventListener("click", function () { var i = names.indexOf(a.getAttribute("data-rt-tour")); if (i >= 0) showRt(i); });
+      });
+      rsec.querySelectorAll(".rt-panel").forEach(function (p) {
+        var hl = function (k) {
+          p.classList.toggle("hl", k != null);
+          p.querySelectorAll("[data-leg]").forEach(function (el) { el.classList.toggle("on", el.getAttribute("data-leg") === k); });
+        };
+        p.querySelectorAll(".rt-stages li[data-leg]").forEach(function (li) {
+          var k = li.getAttribute("data-leg");
+          li.addEventListener("mouseenter", function () { hl(k); });
+          li.addEventListener("mouseleave", function () { hl(null); });
+          li.addEventListener("focus", function () { hl(k); });
+          li.addEventListener("blur", function () { hl(null); });
+          li.addEventListener("click", function () { var on = li.classList.contains("on"); hl(on ? null : k); });
+        });
+      });
+    }
+
     function compose() {
       var f = new FormData(form);
       var lines = [

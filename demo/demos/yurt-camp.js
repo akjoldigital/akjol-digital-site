@@ -21,7 +21,7 @@ window.SITE = {
     shareImage: "assets/img/tr-hero.jpg", favicon: ""
   },
   hero: {
-    eyebrow: "У караван-сарая · 3 200 м",
+    eyebrow: "У караван-сарая · 3 200 м",
     title: "Юрточный лагерь в Таш-Рабате",
     subtitle: "Тёплые юрты, домашняя еда и тишина Великого шёлкового пути. До озера Чатыр-Кёль — один день верхом.",
     image: "assets/img/tr-hero.jpg",
@@ -36,7 +36,7 @@ window.SITE = {
       "Готовим сами, лошадей держим свои и сами водим гостей к Чатыр-Кёлю и на перевал."
     ],
     image: "assets/img/tr-dusk.jpg",
-    stats: [ { value: "8", label: "юрт" }, { value: "3 200 м", label: "над морем" }, { value: "июнь–сент.", label: "сезон" } ]
+    stats: [ { value: "8", label: "юрт" }, { value: "3 200 м", label: "над морем" }, { value: "июнь–сент.", label: "сезон" } ]
   },
   features: {
     eyebrow: "Что входит",
@@ -54,6 +54,8 @@ window.SITE = {
     text: "Цены с ужином и завтраком. Конные прогулки — с нашим конюхом.",
     note: "Для групп от 6 человек ставим отдельную юрту-столовую. Спросите в WhatsApp."
   },
+  routesIntro: { eyebrow: "Маршруты", title: "Верхом к Чатыр-Кёлю", text: "Маршрут нашей самой популярной однодневной прогулки на реальном рельефе." },
+
   tours: [
     {
       name: "Юрта на двоих", tag: "Чаще всего бронируют", image: "assets/img/tr-yurt-inside.jpg",
@@ -72,13 +74,15 @@ window.SITE = {
     {
       name: "Верхом к озеру Чатыр-Кёль", tag: "На целый день", image: "assets/img/tr-chatyrkul.jpg",
       duration: "8–9 часов", difficulty: "Для всех уровней", groupSize: "2–8 всадников", price: 45, priceNote: "за человека",
-      summary: "Через перевал Таш-Рабат к высокогорному озеру на 3 500 м и обратно в лагерь к ужину.",
+      summary: "Через перевал Таш-Рабат к высокогорному озеру на 3 530 м и обратно в лагерь к ужину.",
       itinerary: [
-        "Выезд после завтрака, подъём на перевал (3 900 м).",
+        "Выезд после завтрака, подъём на перевал (3 970 м).",
         "Обед-пикник у озера Чатыр-Кёль.",
         "Возвращение в лагерь к ужину."
       ],
       includes: ["Лошадь и конюх", "Обед-пикник", "Тёплый дождевик"],
+      route: { map: "chatyrkul", pace: "ride", back: true, rowLabels: ["Утро", "После обеда"],
+        stages: ["Вверх по долине Таш-Рабат и через перевал (3 970 м) к Чатыр-Кёлю, пикник у озера.", "Обратно в лагерь той же дорогой, к ужину."] },
       excludes: ["Пограничное разрешение ($10, оформим за вас)"]
     }
   ],
@@ -112,7 +116,8 @@ window.SITE = {
   map: { query: "40.823,75.288", zoom: 10, embedUrl: "" },
   social: { instagram: "https://instagram.com/", facebook: "", tripadvisor: "", youtube: "", tiktok: "", google: "" },
   footer: { text: "Юрточный лагерь у караван-сарая Таш-Рабат, Нарынская область.", legal: "", credit: "Демо-сайт от Ak Jol Digital" },
-  labels: {
+  labels: { navRoutes: "Маршруты", seeRoute: "Карта маршрута", day: "День", km: "км", m: "м", hours: "ч", distance: "Расстояние", ascent: "Набор высоты", highPoint: "Высшая точка", routeNote: "Примерный маршрут на реальном рельефе. Точный путь зависит от погоды и группы.", routeCredit: "Рельеф: SRTM, AWS Terrain Tiles.",
+   
     themeToggle: "Светлая / тёмная тема",
     navAbout: "О лагере", navTours: "Юрты и цены", navGallery: "Фото", navReviews: "Отзывы", navFaq: "Вопросы", navContact: "Контакты",
     bookNow: "Забронировать", seeTours: "Юрты и цены", chatWhatsapp: "Написать в WhatsApp",

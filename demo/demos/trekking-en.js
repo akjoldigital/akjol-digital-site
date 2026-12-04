@@ -54,6 +54,8 @@ window.SITE = {
     text: "Prices per person. Group discounts for 4 or more.",
     note: "Gear rental available: sleeping bag $5/day, trekking poles $2/day."
   },
+  routesIntro: { eyebrow: "Routes", title: "Where we trek", text: "Our multi-day treks drawn on real terrain, with the distance and climb for every day." },
+
   tours: [
     {
       name: "Waterfall Day Hike",
@@ -75,8 +77,9 @@ window.SITE = {
       groupSize: "2-10 hikers",
       price: 260,
       priceNote: "per person",
-      summary: "Camp beside a turquoise glacier lake at 3,500 m and hike up to the ice edge.",
-      itinerary: ["Drive to trailhead, hike to base camp (5 h).", "Climb to the glacier lake, afternoon at leisure (4 h).", "Descend and transfer back (5 h)."],
+      summary: "Camp beside turquoise Ala-Kul lake at 3,530 m, then cross a 3,850 m pass to the hot springs.",
+      itinerary: ["Drive to the Karakol gorge and hike up to Sirota camp in the spruce forest.", "Climb to Ala-Kul lake (3,530 m) and camp by the water.", "Over the Ala-Kul pass (3,850 m) to the Altyn-Arashan hot springs, jeep back to Karakol."],
+      route: { map: "alakul", tab: "Ala-Kul · 3 days" },
       includes: ["Guide and cook", "Tents and mats", "All meals", "Transfers", "Horse to carry bags"],
       excludes: ["Sleeping bag", "Insurance", "Tips"],
       dates: ["Every Wednesday and Saturday, June to September"]
@@ -90,8 +93,9 @@ window.SITE = {
       groupSize: "4-10 hikers",
       price: 690,
       priceNote: "per person",
-      summary: "Cross two passes over 4,000 m, from valley to valley, sleeping in tents and herder camps.",
-      itinerary: ["Arrival and briefing.", "Trek to the first camp.", "Acclimatisation hike.", "First pass (4,050 m).", "Second pass and hot springs.", "Descent and transfer back."],
+      summary: "Two passes near 3,800 m, from valley to valley, with tent camps and a night at the hot springs.",
+      itinerary: ["Arrival in Karakol and briefing.", "From Jeti-Oguz up the Telety valley to the first camp.", "Over the Telety pass (3,770 m) into the Karakol valley.", "Up to Ala-Kul lake and camp by the water.", "Over the Ala-Kul pass (3,850 m) to the Altyn-Arashan hot springs.", "Down the Arashan gorge to Ak-Suu, transfer back."],
+      route: { map: "traverse", tab: "Jeti-Oguz to Ak-Suu · 6 days" },
       includes: ["Guide, cook and porters", "Tents and all meals", "Transfers", "Permits"],
       excludes: ["Flights", "Insurance", "Tips"]
     },
@@ -134,5 +138,6 @@ window.SITE = {
   map: { query: "42.5,78.4", zoom: 9 },
   social: { instagram: "https://instagram.com/", facebook: "https://facebook.com/", youtube: "https://youtube.com/" },
   footer: { text: "Guided treks with certified local mountain guides.", legal: "", credit: "Demo site by Ak Jol Digital" },
-  labels: { themeToggle: "Light / dark theme", navTours: "Treks", tourDetails: "Itinerary & included" }
+  labels: { navRoutes: "Routes", seeRoute: "Route map",
+    themeToggle: "Light / dark theme", navTours: "Treks", tourDetails: "Itinerary & included" }
 };

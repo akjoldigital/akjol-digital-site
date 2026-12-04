@@ -54,6 +54,8 @@ window.SITE = {
     text: "Prices include dinner and breakfast. Horse rides go with our own horseman.",
     note: "For groups of 6 or more we set up a separate dining yurt. Ask on WhatsApp."
   },
+  routesIntro: { eyebrow: "Routes", title: "The ride to Chatyr-Kul", text: "The route of our most popular day ride, drawn on real terrain." },
+
   tours: [
     {
       name: "Yurt for two", tag: "Most booked", image: "assets/img/tr-yurt-inside.jpg",
@@ -72,13 +74,15 @@ window.SITE = {
     {
       name: "Ride to Chatyr-Kul lake", tag: "Full day", image: "assets/img/tr-chatyrkul.jpg",
       duration: "8–9 hours", difficulty: "All levels", groupSize: "2–8 riders", price: 45, priceNote: "per person",
-      summary: "Over the Tash Rabat pass to the high lake at 3,500 m and back to camp for dinner.",
+      summary: "Over the Tash Rabat pass to the high lake at 3,530 m and back to camp for dinner.",
       itinerary: [
-        "Leave after breakfast and climb to the pass (3,900 m).",
+        "Leave after breakfast and climb to the pass (3,970 m).",
         "Picnic lunch by Chatyr-Kul lake.",
         "Ride back to camp for dinner."
       ],
       includes: ["Horse and horseman", "Picnic lunch", "Warm rain cape"],
+      route: { map: "chatyrkul", pace: "ride", back: true, rowLabels: ["Morning", "Afternoon"],
+        stages: ["Up the Tash Rabat valley and over the pass (3,970 m) to Chatyr-Kul for a picnic.", "Back to camp the same way, in time for dinner."] },
       excludes: ["Border permit ($10, we arrange it for you)"]
     }
   ],
@@ -112,7 +116,8 @@ window.SITE = {
   map: { query: "40.823,75.288", zoom: 10, embedUrl: "" },
   social: { instagram: "https://instagram.com/", facebook: "", tripadvisor: "", youtube: "", tiktok: "", google: "" },
   footer: { text: "Yurt camp by the Tash Rabat caravanserai, Naryn region.", legal: "", credit: "Demo site by Ak Jol Digital" },
-  labels: {
+  labels: { navRoutes: "Routes", seeRoute: "Route map",
+   
     themeToggle: "Light / dark theme",
     navAbout: "The camp", navTours: "Yurts & prices", navGallery: "Photos", navReviews: "Reviews", navFaq: "FAQ", navContact: "Contact",
     bookNow: "Book", seeTours: "Yurts & prices", chatWhatsapp: "Message on WhatsApp",

@@ -83,6 +83,8 @@ window.SITE = {
     note: "Private dates available for groups of 2 or more. Ask us on WhatsApp."
   },
 
+  routesIntro: { eyebrow: "Routes", title: "Where we ride", text: "Each multi-day ride drawn on real terrain, with the distance and climb for every day." },
+
   tours: [
     {
       name: "Half-Day Valley Ride",
@@ -106,15 +108,16 @@ window.SITE = {
       groupSize: "2-8 riders",
       price: 290,
       priceNote: "per person",
-      summary: "Cross a high pass to a turquoise mountain lake and spend two nights in nomad yurts.",
+      summary: "Cross a 3,440 m pass to Song-Kul lake and spend two nights in nomad yurts.",
       itinerary: [
-        "Meet at the village, ride up the valley to the first yurt camp.",
-        "Over the pass (3,200 m) and down to the lakeshore yurts.",
-        "Morning gallop along the shore, ride back and transfer home."
+        "Meet in Kyzart village and ride up the valley to a shepherds' camp.",
+        "Over the pass (3,440 m) and down to the yurts on the Song-Kul shore.",
+        "Morning gallop along the north shore, then the car takes you back to Kochkor."
       ],
       includes: ["Horses and guides", "2 nights in yurts", "All meals", "Helmets"],
       excludes: ["Travel insurance", "Drinks", "Tips"],
-      dates: ["Every Saturday, June to September", "Private dates on request"]
+      dates: ["Every Saturday, June to September", "Private dates on request"],
+      route: { map: "songkul", pace: "ride", tab: "Song-Kul · 3 days" }
     },
     {
       name: "7-Day Nomad Expedition",
@@ -127,15 +130,16 @@ window.SITE = {
       priceNote: "per person",
       summary: "A week in the saddle over three passes, with eagle hunters, hot springs and wild camps.",
       itinerary: [
-        "Arrival, welcome dinner and horse fitting.",
-        "Ride to the summer pastures.",
-        "Pass crossing to the high lake.",
-        "Rest day: eagle-hunting demonstration.",
-        "Ride along the lake to the hot springs.",
-        "Final pass and farewell feast.",
-        "Transfer back."
+        "Arrival in Karakol, welcome dinner and horse fitting.",
+        "From Jyrgalan over a low pass to the summer pastures.",
+        "Second pass (3,510 m) to a high camp.",
+        "Rest day at camp: eagle-hunting demonstration.",
+        "Third pass (3,670 m) and down through spruce forest to the Altyn-Arashan hot springs.",
+        "Down the Arashan gorge to Ak-Suu and a farewell feast.",
+        "Transfer to the airport."
       ],
       includes: ["Horses, guides and support car", "6 nights (yurts and guesthouse)", "All meals", "Airport transfer"],
+      route: { map: "karakol-ride", pace: "ride", tab: "Jyrgalan to Ak-Suu · 7 days" },
       excludes: ["Flights", "Travel insurance", "Tips"]
     }
   ],
@@ -209,7 +213,8 @@ window.SITE = {
 
   /* Text used in buttons and headings. Translate these to make the site
      in another language (also set language above, e.g. "ru", "de"). */
-  labels: { themeToggle: "Light / dark theme",
+  labels: { navRoutes: "Routes", seeRoute: "Route map",
+    themeToggle: "Light / dark theme",
     navAbout: "About", navTours: "Tours", navGallery: "Gallery", navReviews: "Reviews", navFaq: "FAQ", navContact: "Contact",
     bookNow: "Book now", seeTours: "See tours & prices", chatWhatsapp: "Chat on WhatsApp",
     from: "from", bookWhatsapp: "WhatsApp", enquire: "Enquire", tourDetails: "Itinerary & what's included",
