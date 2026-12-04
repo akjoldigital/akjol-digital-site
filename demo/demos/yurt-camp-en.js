@@ -63,7 +63,7 @@ window.SITE = {
       excludes: ["Transfer", "Lunch"]
     },
     {
-      name: "Family yurt", image: "assets/img/tr-dinner.jpg",
+      name: "Family yurt", image: "assets/img/tr-family.jpg",
       duration: "per night", difficulty: "Dinner & breakfast", groupSize: "up to 5 guests", price: 120, priceNote: "per yurt",
       summary: "A large yurt for a family or friends. Children under 6 stay free.",
       includes: ["Dinner and breakfast", "Bed linen", "Firewood for the stove"],
@@ -84,9 +84,9 @@ window.SITE = {
   ],
   galleryTitle: "The camp and around",
   gallery: [
-    { src: "assets/img/tr-hero.jpg", alt: "Tash Rabat caravanserai and yurts" },
-    { src: "assets/img/trek-08.jpg", alt: "Milky Way over the yurts" },
-    { src: "assets/img/tr-yurt-inside.jpg", alt: "Inside a yurt" },
+    { src: "assets/img/tr-caravanserai.jpg", alt: "The Tash Rabat caravanserai" },
+    { src: "assets/img/tr-stars.jpg", alt: "Milky Way over the yurts" },
+    { src: "assets/img/tr-dinner.jpg", alt: "Plov for dinner" },
     { src: "assets/img/horse-04.jpg", alt: "Yurts and horses below the peaks" },
     { src: "assets/img/ethno-03.jpg", alt: "Yurt crown" },
     { src: "assets/img/tr-chatyrkul.jpg", alt: "Chatyr-Kul lake under the ridge" }

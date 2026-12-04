@@ -63,7 +63,7 @@ window.SITE = {
       excludes: ["Трансфер", "Обед"]
     },
     {
-      name: "Семейная юрта", image: "assets/img/tr-dinner.jpg",
+      name: "Семейная юрта", image: "assets/img/tr-family.jpg",
       duration: "за ночь", difficulty: "Ужин и завтрак", groupSize: "до 5 гостей", price: 120, priceNote: "за юрту",
       summary: "Большая юрта для семьи или друзей. Детям до 6 лет — бесплатно.",
       includes: ["Ужин и завтрак", "Постельное бельё", "Дрова для печки"],
@@ -84,9 +84,9 @@ window.SITE = {
   ],
   galleryTitle: "Лагерь и окрестности",
   gallery: [
-    { src: "assets/img/tr-hero.jpg", alt: "Караван-сарай Таш-Рабат и юрты" },
-    { src: "assets/img/trek-08.jpg", alt: "Млечный путь над юртами" },
-    { src: "assets/img/tr-yurt-inside.jpg", alt: "Юрта изнутри" },
+    { src: "assets/img/tr-caravanserai.jpg", alt: "Караван-сарай Таш-Рабат" },
+    { src: "assets/img/tr-stars.jpg", alt: "Млечный Путь над юртами" },
+    { src: "assets/img/tr-dinner.jpg", alt: "Плов на ужин" },
     { src: "assets/img/horse-04.jpg", alt: "Юрты и лошади у гор" },
     { src: "assets/img/ethno-03.jpg", alt: "Купол юрты" },
     { src: "assets/img/tr-chatyrkul.jpg", alt: "Озеро Чатыр-Кёль под хребтом" }

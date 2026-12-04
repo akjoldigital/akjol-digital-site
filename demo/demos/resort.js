@@ -63,7 +63,7 @@ window.SITE = {
       excludes: ["Баня ($25 в час)", "Ужин"]
     },
     {
-      name: "Семейный коттедж", image: "assets/img/sh-terrace.jpg",
+      name: "Семейный коттедж", image: "assets/img/sh-cottages.jpg",
       duration: "за ночь", difficulty: "Завтрак включён", groupSize: "до 5 гостей", price: 170, priceNote: "за коттедж",
       summary: "Две спальни, гостиная и большая терраса с видом на закат. Детям до 6 лет — бесплатно.",
       includes: ["Завтрак", "Детская кроватка по запросу", "Лежаки и полотенца на пляже"],
@@ -79,12 +79,12 @@ window.SITE = {
   ],
   galleryTitle: "Берег, коттеджи и закаты",
   gallery: [
-    { src: "assets/img/sh-beach.jpg", alt: "Пляж с лежаками и видом на горы" },
-    { src: "assets/img/sh-hero.jpg", alt: "Коттедж у воды" },
-    { src: "assets/img/sh-food.jpg", alt: "Форель на террасе ресторана" },
+    { src: "assets/img/sh-loungers.jpg", alt: "Лежаки на пляже" },
+    { src: "assets/img/sh-food.jpg", alt: "Форель на ужин" },
+    { src: "assets/img/sh-pier.jpg", alt: "Пирс в тихий день" },
     { src: "assets/img/sh-banya.jpg", alt: "Баня на берегу" },
-    { src: "assets/img/sh-room.jpg", alt: "Спальня с видом на озеро" },
-    { src: "assets/img/sh-yacht.jpg", alt: "Парус на озере" }
+    { src: "assets/img/sh-yacht.jpg", alt: "Парус на закате" },
+    { src: "assets/img/sh-room.jpg", alt: "Деревянная спальня" }
   ],
   reviews: {
     title: "Отзывы гостей",

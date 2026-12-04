@@ -35,7 +35,7 @@ window.SITE = {
       "We are a team of local mountain guides who have walked these ranges since childhood.",
       "Our treks are paced so you enjoy the views, acclimatise properly and arrive at camp with energy to spare."
     ],
-    image: "assets/img/trek-river.jpg",
+    image: "assets/img/trek-meadow.jpg",
     stats: [ { value: "15", label: "routes" }, { value: "8", label: "guides" }, { value: "4.9★", label: "average rating" } ]
   },
   features: {
@@ -69,7 +69,7 @@ window.SITE = {
     {
       name: "Glacier Lake Trek",
       tag: "Most popular",
-      image: "assets/img/trek-05.jpg",
+      image: "assets/img/trek-01.jpg",
       duration: "3 days / 2 nights",
       difficulty: "Moderate",
       groupSize: "2-10 hikers",
@@ -84,7 +84,7 @@ window.SITE = {
     {
       name: "High Pass Traverse",
       tag: "Challenging",
-      image: "assets/img/trek-01.jpg",
+      image: "assets/img/trek-pass.jpg",
       duration: "6 days / 5 nights",
       difficulty: "Challenging",
       groupSize: "4-10 hikers",
@@ -97,7 +97,7 @@ window.SITE = {
     },
     {
       name: "Private Custom Trek",
-      image: "assets/img/trek-09.jpg",
+      image: "assets/img/trek-moraine.jpg",
       duration: "2-14 days",
       difficulty: "Any level",
       groupSize: "Your group",
@@ -107,14 +107,14 @@ window.SITE = {
   ],
   galleryTitle: "From the trail",
   gallery: [
-    { src: "assets/img/trek-03b.jpg", alt: "Red canyon" },
+    { src: "assets/img/trek-skazka.jpg", alt: "Hikers in Skazka canyon" },
+    { src: "assets/img/trek-ridge.jpg", alt: "On the trail above the glacier valley" },
     { src: "assets/img/trek-06.jpg", alt: "Yurt under first snow" },
-    { src: "assets/img/trek-08.jpg", alt: "Milky Way over the yurts" },
-    { src: "assets/img/trek-10.jpg", alt: "Horse in a snowy forest" },
+    { src: "assets/img/trek-sonkul.jpg", alt: "Calm morning on Son-Kul" },
+    { src: "assets/img/trek-snow-climb.jpg", alt: "Climbing to the pass" },
+    { src: "assets/img/trek-dusk-valley.jpg", alt: "Evening in the valley" },
     { src: "assets/img/trek-02.jpg", alt: "Yurts by the waterfall" },
-    { src: "assets/img/trek-05.jpg", alt: "Kel-Suu lake" },
-    { src: "assets/img/trek-01.jpg", alt: "Ala-Kul lake" },
-    { src: "assets/img/trek-river.jpg", alt: "River in the gorge" }
+    { src: "assets/img/trek-10.jpg", alt: "Horse in a snowy forest" }
   ],
   reviews: {
     title: "Hikers' reviews",

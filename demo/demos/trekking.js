@@ -34,7 +34,7 @@ window.SITE = {
       "Мы — команда местных горных гидов, которые ходят по этим хребтам с детства.",
       "Темп походов позволяет наслаждаться видами, правильно акклиматизироваться и приходить в лагерь полными сил."
     ],
-    image: "assets/img/trek-river.jpg",
+    image: "assets/img/trek-meadow.jpg",
     stats: [ { value: "15", label: "маршрутов" }, { value: "8", label: "гидов" }, { value: "4.9★", label: "средняя оценка" } ]
   },
   features: {
@@ -61,7 +61,7 @@ window.SITE = {
       includes: ["Гид", "Обед-пикник", "Трансфер из города"]
     },
     {
-      name: "К ледниковому озеру", tag: "Самый популярный", image: "assets/img/trek-05.jpg",
+      name: "К ледниковому озеру", tag: "Самый популярный", image: "assets/img/trek-01.jpg",
       duration: "3 дня / 2 ночи", difficulty: "Средний", groupSize: "2–10 человек", price: 260, priceNote: "за человека",
       summary: "Лагерь у бирюзового ледникового озера на 3 500 м и подъём к краю ледника.",
       itinerary: ["Трансфер к началу тропы, переход в базовый лагерь (5 ч).", "Подъём к ледниковому озеру, свободное время (4 ч).", "Спуск и трансфер обратно (5 ч)."],
@@ -70,7 +70,7 @@ window.SITE = {
       dates: ["Каждую среду и субботу, июнь–сентябрь"]
     },
     {
-      name: "Траверс через высокие перевалы", tag: "Сложный", image: "assets/img/trek-01.jpg",
+      name: "Траверс через высокие перевалы", tag: "Сложный", image: "assets/img/trek-pass.jpg",
       duration: "6 дней / 5 ночей", difficulty: "Сложный", groupSize: "4–10 человек", price: 690, priceNote: "за человека",
       summary: "Два перевала выше 4 000 м, из долины в долину, ночёвки в палатках и у чабанов.",
       itinerary: ["Прибытие и брифинг.", "Переход к первому лагерю.", "Акклиматизационный выход.", "Первый перевал (4 050 м).", "Второй перевал и горячие источники.", "Спуск и трансфер обратно."],
@@ -78,21 +78,21 @@ window.SITE = {
       excludes: ["Авиабилеты", "Страховка", "Чаевые"]
     },
     {
-      name: "Индивидуальный поход", image: "assets/img/trek-09.jpg",
+      name: "Индивидуальный поход", image: "assets/img/trek-moraine.jpg",
       duration: "2–14 дней", difficulty: "Любой уровень", groupSize: "Ваша группа", price: "По запросу",
       summary: "Расскажите о датах, подготовке и пожеланиях — составим маршрут специально для вас."
     }
   ],
   galleryTitle: "С тропы",
   gallery: [
-    { src: "assets/img/trek-03b.jpg", alt: "Красный каньон" },
+    { src: "assets/img/trek-skazka.jpg", alt: "Тропа в каньоне Сказка" },
+    { src: "assets/img/trek-ridge.jpg", alt: "Тропа над ледниковой долиной" },
     { src: "assets/img/trek-06.jpg", alt: "Юрта под первым снегом" },
-    { src: "assets/img/trek-08.jpg", alt: "Млечный Путь над юртами" },
-    { src: "assets/img/trek-10.jpg", alt: "Лошадь в зимнем лесу" },
+    { src: "assets/img/trek-sonkul.jpg", alt: "Тихое утро на Сон-Куле" },
+    { src: "assets/img/trek-snow-climb.jpg", alt: "Подъём на перевал" },
+    { src: "assets/img/trek-dusk-valley.jpg", alt: "Вечер в долине" },
     { src: "assets/img/trek-02.jpg", alt: "Юрты у водопада" },
-    { src: "assets/img/trek-05.jpg", alt: "Озеро Кель-Суу" },
-    { src: "assets/img/trek-01.jpg", alt: "Озеро Ала-Кёль" },
-    { src: "assets/img/trek-river.jpg", alt: "Река в ущелье" }
+    { src: "assets/img/trek-10.jpg", alt: "Лошадь в зимнем лесу" }
   ],
   reviews: {
     title: "Отзывы туристов",

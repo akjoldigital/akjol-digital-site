@@ -63,21 +63,21 @@ window.SITE = {
       excludes: ["Dinner ($7)"]
     },
     {
-      name: "Family room", image: "assets/img/gh-breakfast.jpg",
+      name: "Family room", image: "assets/img/gh-family-room.jpg",
       duration: "per night", difficulty: "Breakfast included", groupSize: "up to 4 guests", price: 60, priceNote: "per room",
       summary: "Two rooms, a private bathroom and a door onto the terrace. Baby cot on request.",
       includes: ["Breakfast", "Wi-Fi", "Parking"],
       excludes: ["Dinner ($7)"]
     },
     {
-      name: "Eagle hunters and yurt makers", tag: "Half day", image: "assets/img/ethno-eagle.jpg",
+      name: "Eagle hunters and yurt makers", tag: "Half day", image: "assets/img/ethno-eagle-head.jpg",
       duration: "4 hours", difficulty: "For everyone", groupSize: "up to 6 guests", price: 35, priceNote: "per person",
       summary: "An eagle-hunting show and a visit to the yurt workshops of Kyzyl-Tuu village.",
       includes: ["Transfer", "Eagle show", "Yurt workshop"],
       excludes: ["Souvenirs"]
     },
     {
-      name: "Skazka canyon and the beach", tag: "Half day", image: "assets/img/guest-skazka-b.jpg",
+      name: "Skazka canyon and the beach", tag: "Half day", image: "assets/img/trek-skazka.jpg",
       duration: "5 hours", difficulty: "Easy walk", groupSize: "up to 6 guests", price: 25, priceNote: "per person",
       summary: "A walk through the red rocks of Skazka canyon and a swim on the south shore of Issyk-Kul.",
       includes: ["Transfer", "Water", "Entry ticket"],
@@ -86,12 +86,12 @@ window.SITE = {
   ],
   galleryTitle: "House, garden and around",
   gallery: [
-    { src: "assets/img/gh-hero.jpg", alt: "The guesthouse and apricot garden" },
+    { src: "assets/img/gh-village.jpg", alt: "A village house among poplars" },
     { src: "assets/img/gh-beach.jpg", alt: "South shore of Issyk-Kul" },
-    { src: "assets/img/gh-room.jpg", alt: "Garden-view room" },
-    { src: "assets/img/gh-courtyard.jpg", alt: "Evening in the garden" },
-    { src: "assets/img/guest-skazka-b.jpg", alt: "Skazka canyon" },
-    { src: "assets/img/gh-breakfast.jpg", alt: "Home-made breakfast" }
+    { src: "assets/img/gh-courtyard.jpg", alt: "Roses in the garden" },
+    { src: "assets/img/gh-breakfast.jpg", alt: "Home-made breakfast" },
+    { src: "assets/img/gh-shore.jpg", alt: "An empty beach in the morning" },
+    { src: "assets/img/ethno-bluehour.jpg", alt: "Yurt and horses at dusk" }
   ],
   reviews: {
     title: "What guests say",

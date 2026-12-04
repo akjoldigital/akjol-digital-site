@@ -34,7 +34,7 @@ window.SITE = {
       "Наши гиды — из семей, где до сих пор держат лошадей, ставят юрты и охотятся с беркутом. Мы не показываем «шоу для туристов», а берём вас туда, где это просто жизнь.",
       "Часть денег с каждого тура остаётся у семей, которые вас принимают."
     ],
-    image: "assets/img/ethno-eagle-portrait.jpg",
+    image: "assets/img/ethno-eagle-head.jpg",
     stats: [ { value: "12", label: "семей-партнёров" }, { value: "2 000+", label: "гостей" }, { value: "8", label: "лет туров" } ]
   },
   features: {
@@ -72,21 +72,20 @@ window.SITE = {
       includes: ["Транспорт", "Гид", "Показ охоты", "Обед"]
     },
     {
-      name: "Индивидуальный культурный тур", image: "assets/img/ethno-06.jpg",
+      name: "Индивидуальный культурный тур", image: "assets/img/ethno-yurt-interior.jpg",
       duration: "На ваш выбор", difficulty: "Любая", groupSize: "1–20", price: "От $150 за группу",
       summary: "Свадьба, праздник Нооруз, фестиваль кочевников — подберём под ваши даты."
     }
   ],
   galleryTitle: "Моменты наших туров",
   gallery: [
-    { src: "assets/img/ethno-03.jpg", alt: "Купол юрты с кистями" },
+    { src: "assets/img/ethno-yurt-door.jpg", alt: "Вид из двери юрты" },
     { src: "assets/img/ethno-kokboru2.jpg", alt: "Кок-бору на скаку" },
-    { src: "assets/img/ethno-06.jpg", alt: "Внутри красной юрты" },
-    { src: "assets/img/ethno-eagle.jpg", alt: "Беркут" },
+    { src: "assets/img/ethno-dastarkhan.jpg", alt: "Дастархан в юрте" },
+    { src: "assets/img/ethno-bluehour.jpg", alt: "Юрта и лошади в сумерках" },
     { src: "assets/img/ethno-yurtframe.jpg", alt: "Сборка юрты" },
     { src: "assets/img/ethno-kokboru.jpg", alt: "Игроки кок-бору" },
-    { src: "assets/img/ethno-07.jpg", alt: "Тайган" },
-    { src: "assets/img/tr-dinner.jpg", alt: "Дастархан в юрте" }
+    { src: "assets/img/ethno-07.jpg", alt: "Тайган" }
   ],
   reviews: {
     title: "Отзывы гостей",

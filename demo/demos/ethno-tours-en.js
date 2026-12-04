@@ -34,7 +34,7 @@ window.SITE = {
       "Our guides come from families who still keep horses, put up yurts and hunt with golden eagles. We do not stage shows for tourists. We take you where this is simply everyday life.",
       "Part of every tour price stays with the families who host you."
     ],
-    image: "assets/img/ethno-eagle-portrait.jpg",
+    image: "assets/img/ethno-eagle-head.jpg",
     stats: [ { value: "12", label: "partner families" }, { value: "2 000+", label: "guests" }, { value: "8", label: "years of tours" } ]
   },
   features: {
@@ -72,21 +72,20 @@ window.SITE = {
       includes: ["Transport", "Guide", "Hunting display", "Lunch"]
     },
     {
-      name: "Private ethno tour", image: "assets/img/ethno-06.jpg",
+      name: "Private ethno tour", image: "assets/img/ethno-yurt-interior.jpg",
       duration: "Your choice", difficulty: "Any", groupSize: "1–20", price: "From $150 per group",
       summary: "A wedding, Nooruz, a nomad festival: we will match it to your dates."
     }
   ],
   galleryTitle: "Moments from our tours",
   gallery: [
-    { src: "assets/img/ethno-03.jpg", alt: "Yurt crown with tassels" },
+    { src: "assets/img/ethno-yurt-door.jpg", alt: "View from the yurt door" },
     { src: "assets/img/ethno-kokboru2.jpg", alt: "Kok-boru at full gallop" },
-    { src: "assets/img/ethno-06.jpg", alt: "Inside a red yurt" },
-    { src: "assets/img/ethno-eagle.jpg", alt: "Golden eagle" },
+    { src: "assets/img/ethno-dastarkhan.jpg", alt: "Dastarkhan in the yurt" },
+    { src: "assets/img/ethno-bluehour.jpg", alt: "Yurt and horses at dusk" },
     { src: "assets/img/ethno-yurtframe.jpg", alt: "Building a yurt" },
     { src: "assets/img/ethno-kokboru.jpg", alt: "Kok-boru players" },
-    { src: "assets/img/ethno-07.jpg", alt: "Taigan hound" },
-    { src: "assets/img/tr-dinner.jpg", alt: "Dastarkhan in the yurt" }
+    { src: "assets/img/ethno-07.jpg", alt: "Taigan hound" }
   ],
   reviews: {
     title: "Guest reviews",

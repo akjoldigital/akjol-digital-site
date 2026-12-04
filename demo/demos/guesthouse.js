@@ -63,21 +63,21 @@ window.SITE = {
       excludes: ["Ужин ($7)"]
     },
     {
-      name: "Семейный номер", image: "assets/img/gh-breakfast.jpg",
+      name: "Семейный номер", image: "assets/img/gh-family-room.jpg",
       duration: "за ночь", difficulty: "Завтрак включён", groupSize: "до 4 гостей", price: 60, priceNote: "за номер",
       summary: "Две комнаты, своя ванная и выход на террасу. Детская кроватка по запросу.",
       includes: ["Завтрак", "Wi-Fi", "Парковка"],
       excludes: ["Ужин ($7)"]
     },
     {
-      name: "Беркутчи и юртовщики", tag: "Полдня", image: "assets/img/ethno-eagle.jpg",
+      name: "Беркутчи и юртовщики", tag: "Полдня", image: "assets/img/ethno-eagle-head.jpg",
       duration: "4 часа", difficulty: "Для всех", groupSize: "до 6 гостей", price: 35, priceNote: "за человека",
       summary: "Показ охоты с беркутом и мастерская юрт в селе Кызыл-Туу.",
       includes: ["Трансфер", "Показ беркутчи", "Мастерская юрт"],
       excludes: ["Сувениры"]
     },
     {
-      name: "Каньон Сказка и пляж", tag: "Полдня", image: "assets/img/guest-skazka-b.jpg",
+      name: "Каньон Сказка и пляж", tag: "Полдня", image: "assets/img/trek-skazka.jpg",
       duration: "5 часов", difficulty: "Лёгкая прогулка", groupSize: "до 6 гостей", price: 25, priceNote: "за человека",
       summary: "Прогулка по красным скалам каньона Сказка и купание на южном берегу Иссык-Куля.",
       includes: ["Трансфер", "Вода", "Входной билет"],
@@ -86,12 +86,12 @@ window.SITE = {
   ],
   galleryTitle: "Дом, сад и окрестности",
   gallery: [
-    { src: "assets/img/gh-hero.jpg", alt: "Гостевой дом и абрикосовый сад" },
+    { src: "assets/img/gh-village.jpg", alt: "Сельский дом среди тополей" },
     { src: "assets/img/gh-beach.jpg", alt: "Южный берег Иссык-Куля" },
-    { src: "assets/img/gh-room.jpg", alt: "Номер с видом на сад" },
-    { src: "assets/img/gh-courtyard.jpg", alt: "Вечер в саду" },
-    { src: "assets/img/guest-skazka-b.jpg", alt: "Каньон Сказка" },
-    { src: "assets/img/gh-breakfast.jpg", alt: "Домашний завтрак" }
+    { src: "assets/img/gh-courtyard.jpg", alt: "Розы в саду" },
+    { src: "assets/img/gh-breakfast.jpg", alt: "Домашний завтрак" },
+    { src: "assets/img/gh-shore.jpg", alt: "Пустой пляж утром" },
+    { src: "assets/img/ethno-bluehour.jpg", alt: "Юрта и лошади в сумерках" }
   ],
   reviews: {
     title: "Отзывы гостей",

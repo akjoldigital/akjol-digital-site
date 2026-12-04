@@ -1,58 +1,64 @@
 # Photo credits
 
-The horse, trek and ethno photos are Uluk's own photos from tours in Kyrgyzstan
-(F:\Tour Photos\Instagram Top 50), used with permission. The tr-, gh- and sh-
-photos belong to the yurt camp, guesthouse and resort demos.
+Rule for every demo: no visible faces. People appear only from behind or tiny in
+the distance. No AI-generated images.
 
-Rule: no visible faces. Photos where a face could be recognised were removed
-(Dec 2026) and replaced with crops that leave people out, landscapes, or a
-light shade over a small face (horse-05b, trek-03b, guest-skazka-b).
+## Uluk's own tour photos (used with permission)
 
-- horse-*: horse-riding demo (between the ears, yurt camp, rider on the red rock,
-  lone rider in snow, mare and foal, autumn valley, resting horses, river valley,
-  green valley under the range).
-- trek-*: trekking demo (Ala-Kul, yurts by a waterfall, red canyon, river in the
-  gorge, Kel-Suu, yurt in snow, Milky Way, frozen waterfall, black horse in a
-  snowy forest).
-- ethno-*: ethno demo (yurt crown, yurt frame going up, inside a red yurt, taigan,
-  golden eagle, kok-boru horses at full gallop).
+From F:\Tour Photos (Kyrgyzstan tours, 2025-2026). All metadata (GPS) removed.
 
-For a client site, replace these with the client's own photos.
+- horse-*: horse-riding demo (hero: rider among the free herd; grey horse climbing;
+  rider by a winding stream; between the ears at Kol-Ukok; lone rider in a green
+  valley; foal in a stream; saddled horse grazing; Son-Kul at dusk; lone rider in
+  snow; chestnut close-up; grey horse in spring snow; Ala-Kul; rider on the red rock).
+  horse-04 (yurt camp with horses) is used in the yurt-camp gallery.
+- trek-01 (Ala-Kul), trek-02, trek-06, trek-10, trek-meadow, trek-pass, trek-skazka,
+  trek-dusk-valley, trek-sonkul: trekking demo (trek-skazka also on the guesthouse).
+- ethno-03, ethno-07, ethno-kokboru, ethno-kokboru2, ethno-yurtframe, ethno-eagle-head,
+  ethno-yurt-door, ethno-bluehour: culture-tours demo (ethno-eagle-head and
+  ethno-bluehour also on the guesthouse).
+- sh-hero: sunset on the Issyk-Kul beach at Cholpon-Ata, May 2026 (cropped to 4:5).
 
-## Yurt camp, guesthouse, resort and trekking-hero photos (Dec 2026)
+## Stock photos (Wikimedia Commons)
 
-These replace the earlier AI-generated images. One is Uluk's own photo; the rest
-are from Wikimedia Commons under the licences below. CC BY and CC BY-SA photos
-need this credit kept with the site. Files were resized, some were cropped, and
-all metadata was removed; nothing else was changed (CC BY-SA: these edited copies
-are shared under the same licence).
-
-Uluk's own photo (used with permission):
-- sh-hero.jpg: sunset on the Issyk-Kul beach at Cholpon-Ata, May 2026 tour
-  (F:\Tour Photos\2026 Tour A - 30 Apr-09 May\Day 09 - Cholpon-Ata, Issyk-Kul\IMG_4277.HEIC).
-  Cropped to 4:5.
-
-Stock photos (Wikimedia Commons):
+CC BY and CC BY-SA photos need this credit kept with the site. Files were resized,
+some cropped, and all metadata removed; nothing else was changed (CC BY-SA: these
+edited copies are shared under the same licence).
 
 | File | Subject | Photographer | Licence | Source |
 |---|---|---|---|---|
+| trek-hero.jpg | Hikers on a Tien Shan trail | Bruno Rijsman | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Tien_Shan_Mountains_Kyrgyzstan_-_61_(48682779926).jpg |
+| trek-moraine.jpg | Hikers in a Tien Shan glacier valley | Bruno Rijsman | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Tien_Shan_Mountains_Kyrgyzstan_-_84_(48682428648).jpg |
+| trek-ridge.jpg | Hiker above a glacier valley | Bruno Rijsman | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Tien_Shan_Mountains_Kyrgyzstan_-_57_(48682781786).jpg |
+| trek-snow-climb.jpg | Climbers on a snow slope | Bruno Rijsman | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Tien_Shan_Mountains_Kyrgyzstan_-_29_(48682799761).jpg |
+| ethno-yurt-interior.jpg | Kazakh yurt interior (museum) | Nurken | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Yurt_interior_replica_at_Almaty_Central_State_Museum_of_Kazakhstan.jpg |
+| ethno-dastarkhan.jpg | Dastarkhan laid in a yurt | Symbat Bolatova | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:A_set_table_full_of_Kazakh_national_dishes.jpg |
 | tr-hero.jpg | Tash Rabat caravanserai with a yurt camp | WikiTofu | CC BY-SA 3.0 DE | https://commons.wikimedia.org/wiki/File:Tash_Rabat.JPG |
+| tr-caravanserai.jpg | Tash Rabat, September | Martin Jung | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Tash_Rabat_September_2012.jpg |
 | tr-yurt-inside.jpg | Inside a yurt | Incall | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Yurt_from_the_inside_(2025-03-26;_2).jpg |
-| tr-dusk.jpg | Yurt camp at Son-Kul in low evening light | Benjamin Goetzinger | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Lake_Son_Kol,_Kyrgyzstan,_afternoon.jpg |
-| tr-dinner.jpg | Plov, bread, tea and salads | Ekaterina Kvelidze | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Uzbek_pilaf_Samarkand.jpg |
+| tr-family.jpg | Yurt with beds and a stove (display) | Silver Dovelet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mongolian_yurt_(ger)_display_interior_(1)_-_Toronto_Zoo.jpg |
+| tr-dusk.jpg | Yurt camp near Son-Kul in evening light | ThomasG | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:NoviNomad_yurt_camp,_near_Son-Kol_lake,_Kyrgyzstan_-_panoramio_(1).jpg |
+| tr-stars.jpg | Milky Way over yurts, Son-Kul | Benjamin Goetzinger | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Milky_way,_Lake_Son_Kol,_Kyrgyzstan.jpg |
+| tr-dinner.jpg | Plov | Mizu basyo (Japanese Wikipedia) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Polu.jpg |
 | tr-chatyrkul.jpg | Chatyr-Kul lake | Raki_Man | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Lake_Chatyr_-_panoramio.jpg |
-| gh-hero.jpg | Soviet-era house in Karakol | Zossolino | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2015-09-08-091032_-_Karakol,_H%C3%A4user_aus_der_Sowjetzeit.JPG |
-| gh-courtyard.jpg | Guesthouse rose garden in Tamga, Issyk-Kul (cropped) | Ninara from Helsinki, Finland | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tamga,_Issyk-Kul,_Kyrgyzstan_(44623564801).jpg |
+| gh-hero.jpg | Guesthouse garden in Tamga, Issyk-Kul | Ninara from Helsinki, Finland | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tamga,_Issyk-Kul,_Kyrgyzstan_(44573265032).jpg |
+| gh-courtyard.jpg | Guesthouse rose garden in Tamga (cropped) | Ninara from Helsinki, Finland | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tamga,_Issyk-Kul,_Kyrgyzstan_(44623564801).jpg |
+| gh-village.jpg | Village house among poplars | Vmenkov | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:E8042-Milyanfan-house.jpg |
 | gh-room.jpg | Guesthouse bedroom in Karakol (cropped) | Bruno Rijsman | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Karakol_-_280_(49360168662).jpg |
+| gh-family-room.jpg | Guesthouse room in Karakol | Bruno Rijsman | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Karakol_-_281_(49359957511).jpg |
 | gh-breakfast.jpg | Guesthouse table laid for breakfast | Kalpak Travel | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Kyrgyzstan,_guesthouse.jpg |
 | gh-beach.jpg | South shore of Issyk-Kul | Ninara from Helsinki, Finland | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_(43713946455).jpg |
-| sh-beach.jpg | Beach at Kurskoe, Issyk-Kul | Bgag | CC0 | https://commons.wikimedia.org/wiki/File:Beach_in_Kurskoe,_Kirghizistan_01.jpg |
+| gh-shore.jpg | Empty Issyk-Kul beach | Mzximvs VdB | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Issyk-Kul_lake_sunset_(14939485577).jpg |
+| sh-beach.jpg | Pier and beach at Kurskoe, Issyk-Kul | Bgag | CC0 | https://commons.wikimedia.org/wiki/File:Beach_in_Kurskoe,_Kirghizistan_02.jpg |
+| sh-loungers.jpg | Beach with loungers, Issyk-Kul | john panfilov | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Issyk-Kul,_Kyrgyzstan_-_panoramio_(22).jpg |
+| sh-pier.jpg | Issyk-Kul beach and pier | Chen Zhao | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Issyk-Kul_beach.jpg |
+| sh-cottages.jpg | Cabins across a lake | Chris Light | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Across_lake_cabin_1088.jpg |
 | sh-room.jpg | Wooden cottage bedroom | Shixart1985 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Cozy_wooden_bedroom_with_floral_bedding.jpg |
-| sh-terrace.jpg | Jetty and gazebo on a lake in the evening | DPG*o0W0o | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Evening_on_the_lake.jpg |
 | sh-food.jpg | Grilled trout | Bdx | CC0 | https://commons.wikimedia.org/wiki/File:Grilled_trout,_Restaurant_Trofta,_Istog,_2025.jpg |
-| sh-yacht.jpg | Sailing boat on a mountain lake | gcmmoura | Public domain | https://commons.wikimedia.org/wiki/File:Luzern-boat-lake-mountains.jpg |
-| sh-banya.jpg | Lakeside sauna with smoke from the stove | Ximonic (Simo Räsänen) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sauna_building_in_R%C3%B6sk%C3%B6n_leirikeskus,_R%C3%B6sk%C3%B6,_Kitee,_North_Karelia,_Finland,_2025_August_-_3.jpg |
-| trek-hero.jpg | Hikers on a Tien Shan trail | Bruno Rijsman | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Tien_Shan_Mountains_Kyrgyzstan_-_61_(48682779926).jpg |
+| sh-yacht.jpg | Sailing boat at sunset | Sheba_Also 43,000 photos | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Bribie_Island_Passage_at_Sunset-1_(36000205956).jpg |
+| sh-banya.jpg | Lakeside sauna | Ximonic (Simo Räsänen) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sauna_building_in_R%C3%B6sk%C3%B6n_leirikeskus,_R%C3%B6sk%C3%B6,_Kitee,_North_Karelia,_Finland,_2025_August_-_3.jpg |
 
-Not in Kyrgyzstan (mood shots; swap for a client's own photos): sh-room, sh-terrace,
-sh-food, sh-yacht (Lake Lucerne) and sh-banya (Finland). tr-dinner is from Samarkand.
+Not taken in Kyrgyzstan (mood shots; swap for a client's own photos): sh-cottages,
+sh-room, sh-food, sh-yacht, sh-banya, tr-family, ethno-yurt-interior, ethno-dastarkhan.
+
+For a client site, replace these with the client's own photos.
