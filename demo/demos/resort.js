@@ -82,9 +82,9 @@ window.SITE = {
     { src: "assets/img/sh-beach.jpg", alt: "Пляж с лежаками и видом на горы" },
     { src: "assets/img/sh-hero.jpg", alt: "Коттедж у воды" },
     { src: "assets/img/sh-food.jpg", alt: "Форель на террасе ресторана" },
-    { src: "assets/img/sh-banya.jpg", alt: "Баня на берегу вечером" },
+    { src: "assets/img/sh-banya.jpg", alt: "Баня на берегу" },
     { src: "assets/img/sh-room.jpg", alt: "Спальня с видом на озеро" },
-    { src: "assets/img/sh-yacht.jpg", alt: "Яхта у причала" }
+    { src: "assets/img/sh-yacht.jpg", alt: "Парус на озере" }
   ],
   reviews: {
     title: "Отзывы гостей",

@@ -82,9 +82,9 @@ window.SITE = {
     { src: "assets/img/sh-beach.jpg", alt: "The beach with loungers and a mountain view" },
     { src: "assets/img/sh-hero.jpg", alt: "A cottage by the water" },
     { src: "assets/img/sh-food.jpg", alt: "Trout on the restaurant terrace" },
-    { src: "assets/img/sh-banya.jpg", alt: "The sauna on the shore at dusk" },
+    { src: "assets/img/sh-banya.jpg", alt: "The sauna on the shore" },
     { src: "assets/img/sh-room.jpg", alt: "Bedroom with a lake view" },
-    { src: "assets/img/sh-yacht.jpg", alt: "Yacht at the pier" }
+    { src: "assets/img/sh-yacht.jpg", alt: "A sail on the lake" }
   ],
   reviews: {
     title: "What guests say",

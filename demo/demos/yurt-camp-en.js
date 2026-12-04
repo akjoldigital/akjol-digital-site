@@ -89,7 +89,7 @@ window.SITE = {
     { src: "assets/img/tr-yurt-inside.jpg", alt: "Inside a yurt" },
     { src: "assets/img/horse-04.jpg", alt: "Yurts and horses below the peaks" },
     { src: "assets/img/ethno-03.jpg", alt: "Yurt crown" },
-    { src: "assets/img/tr-chatyrkul.jpg", alt: "Riders at Chatyr-Kul lake" }
+    { src: "assets/img/tr-chatyrkul.jpg", alt: "Chatyr-Kul lake under the ridge" }
   ],
   reviews: {
     title: "What guests say",
