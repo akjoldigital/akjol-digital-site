@@ -130,14 +130,14 @@
   var saveData = navigator.connection && navigator.connection.saveData;
   if (hv) {
     if (saveData || window.matchMedia("(prefers-reduced-motion: reduce)").matches) { hv.removeAttribute("autoplay"); hv.preload = "none"; }
-    else { hv.src = "assets/video/hero-loop-h.mp4"; hv.play().catch(function () {}); }
+    else { hv.src = "assets/video/hero-loop-h.mp4?v=6"; hv.play().catch(function () {}); }
   }
   var vm = $("#vmodal"), vp = $("#vplayer");
   var behind = document.querySelectorAll("header, main, footer, #waFloat");
   function setInert(on) { behind.forEach(function (el) { if (on) el.setAttribute("inert", ""); else el.removeAttribute("inert"); }); }
   function closeVideo() { vp.pause(); if (hv && hv.src) hv.play().catch(function () {}); vm.hidden = true; setInert(false); document.body.style.overflow = ""; $("#videoBtn").focus(); }
   $("#videoBtn").addEventListener("click", function () {
-    var src = "assets/video/how-it-works-" + (lang === "en" ? "en" : "ru") + ".mp4";
+    var src = "assets/video/how-it-works-" + (lang === "en" ? "en" : "ru") + ".mp4?v=6";
     if (hv) hv.pause();
     if (vp.getAttribute("src") !== src) vp.src = src;
     vm.hidden = false; setInert(true); document.body.style.overflow = "hidden";
