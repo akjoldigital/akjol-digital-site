@@ -3,6 +3,10 @@
 Rule for every demo: no visible faces. People appear only from behind or tiny in
 the distance. No AI-generated images.
 
+Every photo here carries a large centered "akjol.digital DEMO" watermark
+(tools/watermark/wm.py, Dec 2026) to discourage reuse. Web size only: long edge
+1600px, heroes 1920px.
+
 ## Uluk's own tour photos (used with permission)
 
 From F:\Tour Photos (Kyrgyzstan tours, 2025-2026). All metadata (GPS) removed.
@@ -21,9 +25,11 @@ From F:\Tour Photos (Kyrgyzstan tours, 2025-2026). All metadata (GPS) removed.
 
 ## Stock photos (Wikimedia Commons)
 
-CC BY and CC BY-SA photos need this credit kept with the site. Files were resized,
-some cropped, and all metadata removed; nothing else was changed (CC BY-SA: these
-edited copies are shared under the same licence).
+CC BY and CC BY-SA photos need this credit kept with the site. Changes made: files
+were resized, some cropped, all metadata removed, and a semi-transparent
+"akjol.digital DEMO" watermark was added (Dec 2026). The watermark marks the demo
+site only; it does not claim authorship, and the photographers below do not endorse
+Ak Jol Digital. CC BY-SA: these edited copies are shared under the same licence.
 
 | File | Subject | Photographer | Licence | Source |
 |---|---|---|---|---|
