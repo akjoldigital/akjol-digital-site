@@ -8,7 +8,7 @@ window.AGENCY = {
   instagram: "akjol.digital", // без @
   // Ключ Web3Forms (web3forms.com): заявки с формы приходят на почту.
   // Ключ публичный, его можно хранить здесь. Пусто = форма открывает WhatsApp.
-  formKey: "",
+  formKey: "fc28133b-b591-4c11-b02a-65b4c853dfab",
   city: "Бишкек",
   cityEn: "Bishkek",
   cityKy: "Бишкек",

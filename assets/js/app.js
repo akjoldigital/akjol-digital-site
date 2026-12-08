@@ -88,7 +88,9 @@
     form.summary.value = text;
 
     var btn = form.querySelector("button[type=submit]"); btn.disabled = true; btn.textContent = t("sending");
-    // Заявка уходит на почту через Web3Forms; без ключа или при ошибке открывается WhatsApp
+    // Заявка уходит и в WhatsApp, и на почту (Web3Forms). WhatsApp открываем сразу,
+    // пока идёт клик пользователя, иначе браузер заблокирует новое окно.
+    window.open(wa(text), "_blank");
     var send = A.formKey ? fetch("https://api.web3forms.com/submit", {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
@@ -117,7 +119,6 @@
         msg.innerHTML = t("sent").replace("{wa}", wa(text));
       })
       .catch(function () {
-        window.open(wa(text), "_blank");
         msg.className = "form-msg ok";
         msg.innerHTML = t("fallback").replace("{wa}", wa(text));
       })
