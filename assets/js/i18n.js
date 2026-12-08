@@ -64,7 +64,7 @@ window.I18N = {
   "heroWa": "или написать в WhatsApp",
   "close": "Закрыть",
   "videoLabel": "Видео: как мы работаем",
-  "metaDesc": "Сайт для туроператора, юрточного лагеря или гостевого дома за 10–14 дней. Русский и английский, заявки в WhatsApp и на почту. $750 один раз, без абонентской платы. Бишкек."
+  "metaDesc": "Сайт для туроператора, юрточного лагеря или гостевого дома за 10–14 дней. Русский и английский, заявки в WhatsApp и на почту. $800 один раз, без абонентской платы. Бишкек."
  },
  "en": {
   "navWork": "Examples",
@@ -130,7 +130,7 @@ window.I18N = {
   "heroWa": "or message us on WhatsApp",
   "close": "Close",
   "videoLabel": "Video: how we work",
-  "metaDesc": "A website for your tour company, yurt camp or guesthouse in 10–14 days. Russian and English, booking requests to WhatsApp and email. $750 once, no monthly fee. Bishkek."
+  "metaDesc": "A website for your tour company, yurt camp or guesthouse in 10–14 days. Russian and English, booking requests to WhatsApp and email. $800 once, no monthly fee. Bishkek."
  },
  "ky": {
   "navWork": "Мисалдар",
@@ -196,6 +196,6 @@ window.I18N = {
   "heroWa": "же WhatsApp аркылуу жазуу",
   "close": "Жабуу",
   "videoLabel": "Видео: биз кантип иштейбиз",
-  "metaDesc": "Туроператор, боз үй лагери же конок үй үчүн сайт 10–14 күндө. Орусча жана англисче, өтүнмөлөр WhatsApp'ка жана почтага. $750 бир жолу, ай сайын төлөм жок. Бишкек."
+  "metaDesc": "Туроператор, боз үй лагери же конок үй үчүн сайт 10–14 күндө. Орусча жана англисче, өтүнмөлөр WhatsApp'ка жана почтага. $800 бир жолу, ай сайын төлөм жок. Бишкек."
  }
 };
