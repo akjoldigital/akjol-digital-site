@@ -14,7 +14,7 @@ window.AGENCY = {
   cityKy: "Бишкек",
 
   // Цена: один платёж, без абонентской платы
-  price: 800,
+  price: 600,
   includes: [
     "Сайт на русском и английском",
     "Тексты пишем сами, по вашим программам и голосовым",
@@ -58,7 +58,7 @@ window.AGENCY = {
   ],
   includedTours: 15,
   extraTourPrice: 15,
-  firstClientsDiscount: 50, // % для первых 5 клиентов (0 — выключить)
+  firstClientsDiscount: 0,  // % для первых 5 клиентов (0 — выключить)
 
   demos: [
     { title: "Конные туры", titleEn: "Horse-riding tours", titleKy: "Атчан турлар", img: "assets/img/demo-horse.jpg", url: "demo/?demo=horse-riding" },
