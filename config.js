@@ -58,7 +58,7 @@ window.AGENCY = {
   ],
   includedTours: 15,
   extraTourPrice: 15,
-  firstClientsDiscount: 0,  // % для первых 5 клиентов (0 — выключить)
+  firstClientsDiscount: 50, // % для первых 5 клиентов (0 — выключить)
 
   demos: [
     { title: "Конные туры", titleEn: "Horse-riding tours", titleKy: "Атчан турлар", img: "assets/img/demo-horse.jpg", url: "demo/?demo=horse-riding" },
