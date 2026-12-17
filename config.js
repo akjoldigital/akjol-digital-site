@@ -3,11 +3,13 @@ window.AGENCY = {
   brand: "Ak Jol Digital",
   domain: "akjoldigital.com",
   whatsapp: "996553359010",   // только цифры, с кодом страны
+  // true = после отправки формы ещё и открывается WhatsApp с заявкой. false = заявка только на почту.
+  whatsappForm: false,
   telegram: "akjoldigital",   // без @
   email: "uluk@akjoldigital.com",
   instagram: "akjol.digital", // без @
   // Ключ Web3Forms (web3forms.com): заявки с формы приходят на почту.
-  // Ключ публичный, его можно хранить здесь. Пусто = форма открывает WhatsApp.
+  // Ключ публичный, его можно хранить здесь. Пусто = заявки на почту не уходят.
   formKey: "fc28133b-b591-4c11-b02a-65b4c853dfab",
   city: "Бишкек",
   cityEn: "Bishkek",

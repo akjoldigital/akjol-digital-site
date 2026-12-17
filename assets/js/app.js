@@ -9,6 +9,7 @@
   var money = function (n) { return "$" + Math.round(n).toLocaleString(lang === "en" ? "en-US" : "ru-RU"); };
   var wa = function (s) { return "https://wa.me/" + A.whatsapp + (s ? "?text=" + encodeURIComponent(s) : ""); };
   var form = $("#leadForm");
+  var waForm = A.whatsappForm !== false; // открывать ли WhatsApp после отправки формы
 
   function links() {
     $("#waLink").href = $("#waFloat").href = $("#heroWa").href = wa(t("hello"));
@@ -88,9 +89,9 @@
     form.summary.value = text;
 
     var btn = form.querySelector("button[type=submit]"); btn.disabled = true; btn.textContent = t("sending");
-    // Заявка уходит и в WhatsApp, и на почту (Web3Forms). WhatsApp открываем сразу,
+    // Заявка уходит на почту (Web3Forms), а при whatsappForm: true ещё и в WhatsApp. WhatsApp открываем сразу,
     // пока идёт клик пользователя, иначе браузер заблокирует новое окно.
-    window.open(wa(text), "_blank");
+    if (waForm) window.open(wa(text), "_blank");
     var send = A.formKey ? fetch("https://api.web3forms.com/submit", {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
@@ -116,11 +117,12 @@
       .then(function () {
         form.reset(); calc();
         msg.className = "form-msg ok";
-        msg.innerHTML = t("sent").replace("{wa}", wa(text));
+        msg.innerHTML = waForm ? t("sent").replace("{wa}", wa(text)) : t("sentMail");
       })
       .catch(function () {
-        msg.className = "form-msg ok";
-        msg.innerHTML = t("fallback").replace("{wa}", wa(text));
+        msg.className = waForm ? "form-msg ok" : "form-msg err";
+        msg.innerHTML = waForm ? t("fallback").replace("{wa}", wa(text))
+          : t("errSend").replace("{tg}", "https://t.me/" + A.telegram).split("{email}").join(A.email);
       })
       .then(function () { btn.disabled = false; btn.textContent = t("fSend"); });
   });
