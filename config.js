@@ -5,8 +5,7 @@ window.AGENCY = {
   whatsapp: "996550748019",   // только цифры, с кодом страны
   // true = после отправки формы ещё и открывается WhatsApp с заявкой. false = заявка только на почту.
   whatsappForm: true,
-  telegram: "akjoldigital",   // без @
-  email: "uluk@akjoldigital.com",
+  email: "akjoldigital@gmail.com",
   instagram: "akjol.digital", // без @
   // Ключ Web3Forms (web3forms.com): заявки с формы приходят на почту.
   // Ключ публичный, его можно хранить здесь. Пусто = заявки на почту не уходят.

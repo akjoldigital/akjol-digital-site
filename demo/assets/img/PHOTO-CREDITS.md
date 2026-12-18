@@ -7,7 +7,7 @@ Every photo here carries a large centered "akjol.digital DEMO" watermark
 (tools/watermark/wm.py, Dec 2026) to discourage reuse. Web size only: long edge
 1600px, heroes 1920px.
 
-## Uluk's own tour photos (used with permission)
+## Our own tour photos (used with permission)
 
 From F:\Tour Photos (Kyrgyzstan tours, 2025-2026). All metadata (GPS) removed.
 

@@ -13,8 +13,8 @@
 
   function links() {
     $("#waLink").href = $("#waFloat").href = $("#heroWa").href = wa(t("hello"));
-    $("#tgLink").href = "https://t.me/" + A.telegram;
-    ["#waLink", "#waFloat", "#heroWa", "#tgLink"].forEach(function (s) { $(s).target = "_blank"; $(s).rel = "noopener"; });
+    var ml = $("#mailLink"); if (ml) { ml.href = "mailto:" + A.email; ml.textContent = A.email; }
+    ["#waLink", "#waFloat", "#heroWa"].forEach(function (s) { $(s).target = "_blank"; $(s).rel = "noopener"; });
   }
 
   function render() {
@@ -49,7 +49,6 @@
 
   $("#footLinks").innerHTML =
     '<a href="https://instagram.com/' + A.instagram + '" target="_blank" rel="noopener">Instagram</a>' +
-    '<a href="https://t.me/' + A.telegram + '" target="_blank" rel="noopener">Telegram</a>' +
     '<a href="https://wa.me/' + A.whatsapp + '" target="_blank" rel="noopener">WhatsApp</a>' +
     '<a href="mailto:' + A.email + '">' + A.email + "</a>";
 
@@ -122,7 +121,7 @@
       .catch(function () {
         msg.className = waForm ? "form-msg ok" : "form-msg err";
         msg.innerHTML = waForm ? t("fallback").replace("{wa}", wa(text))
-          : t("errSend").replace("{tg}", "https://t.me/" + A.telegram).split("{email}").join(A.email);
+          : t("errSend").replace("{wa}", wa("")).split("{email}").join(A.email);
       })
       .then(function () { btn.disabled = false; btn.textContent = t("fSend"); });
   });
