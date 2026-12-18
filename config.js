@@ -2,9 +2,9 @@
 window.AGENCY = {
   brand: "Ak Jol Digital",
   domain: "akjoldigital.com",
-  whatsapp: "996553359010",   // только цифры, с кодом страны
+  whatsapp: "996550748019",   // только цифры, с кодом страны
   // true = после отправки формы ещё и открывается WhatsApp с заявкой. false = заявка только на почту.
-  whatsappForm: false,
+  whatsappForm: true,
   telegram: "akjoldigital",   // без @
   email: "uluk@akjoldigital.com",
   instagram: "akjol.digital", // без @
