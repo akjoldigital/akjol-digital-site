@@ -139,10 +139,7 @@
   function setInert(on) { behind.forEach(function (el) { if (on) el.setAttribute("inert", ""); else el.removeAttribute("inert"); }); }
   function closeVideo() { vp.pause(); if (hv && hv.src) hv.play().catch(function () {}); vm.hidden = true; setInert(false); document.body.style.overflow = ""; $("#videoBtn").focus(); }
   $("#videoBtn").addEventListener("click", function () {
-    // На телефоне в портретной ориентации русская версия открывается вертикальной (9:16)
-    var tall = lang !== "en" && window.matchMedia("(max-width: 860px) and (orientation: portrait)").matches;
-    vp.classList.toggle("tall", tall);
-    var src = "assets/video/how-it-works-" + (lang === "en" ? "en" : tall ? "ru-vertical" : "ru") + ".mp4?v=7";
+    var src = "assets/video/how-it-works-" + (lang === "en" ? "en" : "ru") + ".mp4?v=7";
     if (hv) hv.pause();
     if (vp.getAttribute("src") !== src) vp.src = src;
     vm.hidden = false; setInert(true); document.body.style.overflow = "hidden";
