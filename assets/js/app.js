@@ -132,14 +132,17 @@
   var saveData = navigator.connection && navigator.connection.saveData;
   if (hv) {
     if (saveData || window.matchMedia("(prefers-reduced-motion: reduce)").matches) { hv.removeAttribute("autoplay"); hv.preload = "none"; }
-    else { hv.src = "assets/video/hero-loop-h.mp4?v=6"; hv.play().catch(function () {}); }
+    else { hv.src = "assets/video/hero-loop-h.mp4?v=7"; hv.play().catch(function () {}); }
   }
   var vm = $("#vmodal"), vp = $("#vplayer");
   var behind = document.querySelectorAll("header, main, footer, #waFloat");
   function setInert(on) { behind.forEach(function (el) { if (on) el.setAttribute("inert", ""); else el.removeAttribute("inert"); }); }
   function closeVideo() { vp.pause(); if (hv && hv.src) hv.play().catch(function () {}); vm.hidden = true; setInert(false); document.body.style.overflow = ""; $("#videoBtn").focus(); }
   $("#videoBtn").addEventListener("click", function () {
-    var src = "assets/video/how-it-works-" + (lang === "en" ? "en" : "ru") + ".mp4?v=6";
+    // На телефоне в портретной ориентации русская версия открывается вертикальной (9:16)
+    var tall = lang !== "en" && window.matchMedia("(max-width: 860px) and (orientation: portrait)").matches;
+    vp.classList.toggle("tall", tall);
+    var src = "assets/video/how-it-works-" + (lang === "en" ? "en" : tall ? "ru-vertical" : "ru") + ".mp4?v=7";
     if (hv) hv.pause();
     if (vp.getAttribute("src") !== src) vp.src = src;
     vm.hidden = false; setInert(true); document.body.style.overflow = "hidden";
